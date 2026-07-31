@@ -110,6 +110,18 @@ img, video {
   pointer-events: none;
 }
 
+/* Sidebar flexbox layout to enforce element ordering inside aside */
+aside {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Force cards containing 'Quick Links' or 'Frequently Asked Questions' to top inside aside */
+aside .quick-links-card,
+aside .faq-card {
+  order: -1;
+}
+
 .sponsor-slide.active {
   opacity: 1;
   pointer-events: auto;
@@ -236,6 +248,87 @@ nav a:hover {
   display: flex;
   flex-direction: column; /* Mobile first: single vertical column */
   gap: 1.5rem;
+}
+
+/* Force sidebar above main content on small/mobile screens */
+@media (max-width: 767px) {
+  .main-layout > aside {
+    order: -1;
+  }
+}
+
+/* Prevent grid items from blowing out width on split screens */
+.main-layout > main,
+.main-layout > aside {
+  min-width: 0;
+}
+
+/* Trigger 2-column layout only when screen is wide enough (>= 1024px) */
+@media (min-width: 768px) {
+  .topbar {
+    flex-direction: row;
+    height: 100px;
+    padding: 0 20px;
+    justify-content: space-between;
+  }
+
+  .topbar-left,
+  .topbar-right {
+    flex: 1;
+  }
+
+  .topbar-right {
+    justify-content: flex-end;
+  }
+
+  .logo {
+    height: 80px;
+  }
+
+  .sponsor-ticker {
+    height: 80px;
+  }
+
+  .nav-container {
+    flex-direction: row;
+  }
+
+  .hero {
+    padding: 5rem 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  /* Dynamically scale side-by-side columns down to narrower split-screen widths */
+  .main-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  .calendar-cell {
+    min-height: 64px;
+    padding: 8px 4px;
+  }
+
+  .event-badge {
+    font-size: 0.65rem;
+  }
+
+  .weather-widget-container iframe {
+    height: 770px;
+  }
+
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
 }
 
 /* Cards */
@@ -545,12 +638,14 @@ footer {
     font-size: 2.5rem;
   }
 
+  /* Two-column layout side-by-side */
   .main-layout {
     display: grid;
     grid-template-columns: 2fr 1fr;
     margin: 2rem auto;
     padding: 0 1.5rem;
     gap: 2rem;
+    align-items: start; /* Prevents sidebar from stretching unnaturally */
   }
 
   .calendar-cell {
