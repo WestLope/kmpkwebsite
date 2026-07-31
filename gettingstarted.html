@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Getting Started | KMP Kart Raceway</title>
+  
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Page-specific inline extensions to match homepage card styling */
+    .hero-subtitle {
+      font-size: 1.25rem;
+      color: var(--accent-yellow);
+      font-weight: 700;
+      margin-top: -0.5rem;
+      margin-bottom: 1.5rem;
+      font-style: italic;
+    }
+
+    .cta-btn-wrapper {
+      margin-top: 1.5rem;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent-yellow);
+      color: var(--text-dark);
+      padding: 0.85rem 1.75rem;
+      border-radius: 4px;
+      font-weight: 800;
+      text-transform: uppercase;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .btn-primary:hover {
+      background: #e5b800;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+    }
+
+    .article-text p {
+      margin-bottom: 1.25rem;
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      line-height: 1.7;
+    }
+
+    .contact-card h2 {
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-instructions {
+      margin-bottom: 1.25rem;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .form-group label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--primary-dark);
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 0.75rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+
+    .contact-form textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .contact-form button {
+      background: var(--primary-green);
+      color: white;
+      padding: 0.85rem;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .contact-form button:hover {
+      background: var(--primary-dark);
+    }
+
+    .faq-list {
+      list-style-type: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .faq-list li {
+      padding: 0.75rem 1rem;
+      background: #f1f3f5;
+      border-left: 3px solid var(--primary-green);
+      border-radius: 0 4px 4px 0;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="topbar">
+    <!-- Left placeholder balances layout so nav remains truly centered -->
+    <div class="topbar-left">
+        <a href="index.html">
+            <img src="./content/kmpklogo.avif" alt="KMPK Logo" class="logo">
+        </a>
+    </div>
+
+    <!-- Centered Navigation Links -->
+    <nav class="topbar-nav">
+        <a href="gettingstarted.html">Getting Started</a>
+        <a href="raceinfo.html">Race Info</a>
+        <a href="ckra.html">CKRA</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="index.html#more">More</a>
+    </nav>
+
+    <!-- Right Sponsor Ticker / Image Deck -->
+    <div class="topbar-right">
+        <div class="sponsor-ticker" id="sponsorTicker">
+            <div class="sponsor-slide active">
+                <img src="./content/x37products.avif" alt="X37 Pit Products" />
+            </div>
+            <div class="sponsor-slide">
+                <img src="./content/acrossthepond.avif" alt="ATP Logo" />
+            </div>
+            <div class="sponsor-slide">
+                <img src="./content/cpt.avif" alt="Chardon Performance" />
+            </div>
+            <div class="sponsor-slide">
+                <img src="./content/chardonwelding.avif" alt="Chardon Welding" />
+            </div>
+            <div class="sponsor-slide">
+                <img src="./content/klotz.avif" alt="Klotz" />
+            </div>
+            <div class="sponsor-slide">
+                <img src="./content/rocketech.avif" alt="Rocketech" />
+            </div>
+            <div class="sponsor-slide">
+                <img src="./content/redigo.avif" alt="Redigo Banner" />
+            </div>
+            <div class="sponsor-slide">
+                <img src="./content/cometic.avif" alt="Cometic Banner" />
+            </div>
+        </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Starting Off On The Right Foot</h1>
+      <div class="hero-subtitle">(That's the fast one, isn't it?)</div>
+      <p>Everything you need to know about starting your karting journey with safety, fun, and smart budget goals.</p>
+      <div class="cta-btn-wrapper">
+        <a href="#contact-form" class="btn-primary">Click Here For More Info</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Layout -->
+  <div class="main-layout">
+    
+    <!-- Left Main Content Column -->
+    <main>
+      <article class="card article-text">
+        <h2>Getting Started Guide</h2>
+        
+        <p>The first item to consider is "Why are you racing karts?" For most parents and kids, they are involved in kart racing for the fun and challenge offered by this sport. The fun is found in the friendships that develop, the quality time that families spend together and of course, the thrill of the racing experience. The challenge lies in developing the knowledge, skill and expertise necessary to setup and drive a competitive racing kart.</p>
+
+        <p>The trick here is to work to meet the challenges without ruining the fun. Heck, if you're going to be miserable, you can certainly find a cheaper way to do it than kart racing! So, how can this be done without getting frustrated and at the same time getting the best value for your racing dollar? First, start by setting reasonable and obtainable goals. Then, you'll want to document your progress so that you can have a record of your accomplishments. It is always nice to step back and say, "Look what we've done!" Once you meet a goal, of course enjoy it, but then set your sights on your next target.</p>
+
+        <p>Your first goal should be to put a safe kart and driver out on the track. Start by familiarizing yourself with the safety tech requirements found in the NKA manual, or contacting the person in charge of Tech/ Race operations for some guidance. Once you have a safe kart, it is time to have a safe driver. This means having all the appropriate driver safety equipment (helmet, protective clothing, neck brace, etc.) and a driver that has developed some comfort and competence in driving on the track. You'll need to spend some significant time at the track on practice days. In the beginning, allow the driver the opportunity to get comfortable before looking at lap times. After your driver can easily control the kart, and understands the rules (flags, and other race and track procedures), you can get out the stopwatch and start setting some goals. You should be looking to develop the driver to a level where he or she can competently drive fast enough to stay on the lead lap, and then, you are ready for race day.</p>
+
+        <p>Now, you and your driver should be feeling pretty good about what you're doing and what you've accomplished so far. Give each other a nice pat on the back, set your next target, and keep your goals reasonable. The first few races, you and your driver should be thinking about staying safe, learning more about setting up the chassis, driving the preferred race line and subsequently, improving lap times. As long as you're showing some improvement, then you're on the right track.</p>
+
+        <p>It is at this point that many new karters run into trouble. They loose sight of the learning curve involved in racing and think that if they buy that new, blueprinted motor, the latest greatest chassis, or similar item, then they will be instantly placed in the winners circle. Keep in mind that the most valuable tools for the new karting team is experience for the mechanic and seat time for the driver. Get the most out of the equipment that you have before even thinking about spending a dime on new or better stuff. In the beginning, you'll find more speed by improving driver and mechanic skill and knowledge than you will find in any piece of high dollar equipment. Hey this is racing, you'll find plenty of opportunities to spend money, and that's all right, but you'll have more good times and memorable moments if you focus on your teamwork and accomplishments first.</p>
+      </article>
+
+      <!-- Contact Message Section -->
+      <section class="card contact-card" id="contact-form">
+        <h2>Want More Information? Send Us A Message!</h2>
+        <p class="contact-instructions">
+          <strong>Some information to include in your message:</strong> Age of the driver(s), where you are from, and any past experiences in motorsports.
+        </p>
+
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent! WE LOOK FORWARD TO HEARING FROM YOU');">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Full Name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="email@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="driver-age">Driver Age(s)</label>
+            <input type="text" id="driver-age" placeholder="e.g. 10 years old">
+          </div>
+
+          <div class="form-group">
+            <label for="location">Where are you from?</label>
+            <input type="text" id="location" placeholder="City, State">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message & Motorsports Experience</label>
+            <textarea id="message" placeholder="Tell us about your background or any specific questions you have..." required></textarea>
+          </div>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Right Sidebar Column -->
+    <aside>
+      <!-- FAQ Sidebar Card -->
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+        <p style="margin-bottom: 1rem; font-size: 0.9rem; color: #555;">
+          Have questions? Send us a message and we'll help you with:
+        </p>
+        <ul class="faq-list">
+          <li>What is the average cost of karting?</li>
+          <li>Where do I get equipment?</li>
+          <li>How do I try it before starting?</li>
+          <li>What class would I be in?</li>
+          <li>What are the safety standards?</li>
+          <li>How much are membership and racing fees?</li>
+          <li>Where can I get help learning the in's and out's of karting?</li>
+        </ul>
+      </section>
+
+      <!-- Join Mailing List -->
+      <section class="card">
+        <h2>Join the Mailing List!</h2>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </aside>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <h4>Kuhnle Motorsports Park Kart Raceway</h4>
+        <p>8233 Sidley Road - Thompson, Ohio 44086</p>
+        <p>Phone: 440-289-5291</p>
+      </div>
+    </div>
+    <div class="copyright">
+      &copy; 2026 Championship Kart Racing Association | RippleChar Limited
+    </div>
+  </footer>
+
+  <!-- JavaScript for Sponsor Ticker Sync -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const slides = document.querySelectorAll('.sponsor-slide');
+      let currentIndex = 0;
+      const intervalTime = 5000;
+
+      if (slides.length > 0) {
+        setInterval(() => {
+          slides[currentIndex].classList.remove('active');
+          currentIndex = (currentIndex + 1) % slides.length;
+          slides[currentIndex].classList.add('active');
+        }, intervalTime);
+      }
+    });
+  </script>
+</body>
+</html>

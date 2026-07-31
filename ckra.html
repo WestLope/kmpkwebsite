@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CKRA | KMP Kart Raceway</title>
+  
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Page-specific inline extensions matching site layout */
+    .hero-subtitle {
+      font-size: 1.25rem;
+      color: var(--accent-yellow);
+      font-weight: 700;
+      margin-top: -0.5rem;
+      margin-bottom: 1.5rem;
+      font-style: italic;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent-yellow);
+      color: var(--text-dark);
+      padding: 0.85rem 1.75rem;
+      border-radius: 4px;
+      font-weight: 800;
+      text-transform: uppercase;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .btn-primary:hover {
+      background: #e5b800;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+    }
+
+    .article-text p {
+      margin-bottom: 1.25rem;
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      line-height: 1.7;
+    }
+
+    .info-box {
+      background: #f8f9fa;
+      border-left: 4px solid var(--primary-green, #28a745);
+      padding: 1.25rem;
+      margin-top: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .board-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .board-member-card {
+      background: #f8f9fa;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .board-role {
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--primary-dark, #111);
+      letter-spacing: 0.5px;
+      margin-bottom: 0.25rem;
+    }
+
+    .board-name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #333;
+    }
+
+    .quick-links-list {
+      list-style-type: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .quick-links-list a {
+      display: block;
+      padding: 0.75rem 1rem;
+      background: #f1f3f5;
+      border-left: 3px solid var(--primary-green, #28a745);
+      border-radius: 0 4px 4px 0;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--primary-dark, #111);
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .quick-links-list a:hover {
+      background: #e9ecef;
+      padding-left: 1.25rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="index.html">
+        <img src="./content/kmpklogo.avif" alt="KMPK Logo" class="logo">
+      </a>
+    </div>
+
+    <!-- Centered Navigation Links -->
+    <nav class="topbar-nav">
+        <a href="gettingstarted.html">Getting Started</a>
+        <a href="raceinfo.html">Race Info</a>
+        <a href="ckra.html">CKRA</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="index.html#more">More</a>
+    </nav>
+
+    <!-- Right Sponsor Ticker / Image Deck -->
+    <div class="topbar-right">
+      <div class="sponsor-ticker" id="sponsorTicker">
+        <div class="sponsor-slide active">
+          <img src="./content/x37products.avif" alt="X37 Pit Products" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/acrossthepond.avif" alt="ATP Logo" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/cpt.avif" alt="Chardon Performance" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/chardonwelding.avif" alt="Chardon Welding" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/klotz.avif" alt="Klotz" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/rocketech.avif" alt="Rocketech" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/redigo.avif" alt="Redigo Banner" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/cometic.avif" alt="Cometic Banner" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Championship Kart Racing Association</h1>
+      <div class="hero-subtitle">The Racing Club Behind KMP Kart Raceway</div>
+      <p>Dedicated to fostering competitive, safe, and family-friendly kart racing in Northeast Ohio.</p>
+    </div>
+  </section>
+
+  <!-- Main Content Layout -->
+  <div class="main-layout">
+    
+    <!-- Left Main Content Column -->
+    <main>
+
+      <!-- About CKRA -->
+      <article class="card article-text" id="about-ckra">
+        <h2>About CKRA</h2>
+        <p>The Championship Kart Racing Association (CKRA) operates racing events at Kuhnle Motorsports Park Kart Raceway. Our goal is to promote competitive kart racing for drivers of all ages, from beginners taking their first laps in Kid Karts to experienced veteran racers.</p>
+        
+        <p>CKRA runs events sanctioned under the National Karting Alliance (NKA), maintaining high standards for technical inspection, track safety, and fair competition across all our race classes.</p>
+      </article>
+
+      <!-- Board of Directors Section -->
+      <article class="card article-text" id="board">
+        <h2>2025 Board of Directors</h2>
+        <p>Our dedicated board members manage club operations, event planning, and track rules to ensure a safe and competitive environment for all racers.</p>
+
+        <div class="board-grid">
+          <div class="board-member-card">
+            <div class="board-role">President</div>
+            <div class="board-name">Doug Marsh</div>
+          </div>
+
+          <div class="board-member-card">
+            <div class="board-role">Vice-President</div>
+            <div class="board-name">Jeff Goetz</div>
+          </div>
+
+          <div class="board-member-card">
+            <div class="board-role">Secretary</div>
+            <div class="board-name">Bob Davis</div>
+          </div>
+
+          <div class="board-member-card">
+            <div class="board-role">Treasurer</div>
+            <div class="board-name">James Denholm</div>
+          </div>
+
+          <div class="board-member-card">
+            <div class="board-role">Trustee</div>
+            <div class="board-name">Jesse Nolan</div>
+          </div>
+
+          <div class="board-member-card">
+            <div class="board-role">Trustee</div>
+            <div class="board-name">Barry Szczepanski</div>
+          </div>
+
+          <div class="board-member-card">
+            <div class="board-role">Trustee</div>
+            <div class="board-name">Dan Burdecki</div>
+          </div>
+
+          <div class="board-member-card">
+            <div class="board-role">Trustee</div>
+            <div class="board-name">TBD</div>
+          </div>
+
+          <div class="board-member-card">
+            <div class="board-role">Trustee</div>
+            <div class="board-name">TBD</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Membership & Registration Card -->
+      <article class="card article-text" id="membership">
+        <h2>CKRA Membership</h2>
+        <p>Joining CKRA grants drivers discounted race entry fees, eligibility for season championship points, and official club voting privileges.</p>
+
+        <div class="info-box">
+          <p style="margin-bottom: 0.5rem;"><strong>Annual Associate Membership:</strong> $50.00 at the track / $35.00 if paid by mail</p>
+          <p style="margin-bottom: 0.5rem;"><strong>Mail Membership form &amp; payment to:</strong></p>
+          <p style="margin-bottom: 0.25rem; font-family: monospace; font-size: 1rem;">
+            James Denholm<br>
+            7153 Farnham Dr<br>
+            Mentor, Ohio 44060
+          </p>
+          <p style="margin-top: 0.5rem; margin-bottom: 0;"><small><em>* Please make checks payable to <strong>CKRA</strong>.</em></small></p>
+        </div>
+
+        <p>Download the official membership form below, fill it out, and bring it to the track or mail it in ahead of race day:</p>
+
+        <div style="margin-top: 1.25rem;">
+          <a href="https://5a6160e0-a74f-4ff6-8f42-d79a4931a856.filesusr.com/ugd/5e712b_f8e0ad9e56e547b198bf50924378091c.pdf" target="_blank" class="btn-primary" style="display: inline-block; padding: 0.65rem 1.25rem; font-size: 0.9rem;">
+            Membership Form (PDF)
+          </a>
+        </div>
+
+        <div style="margin-top: 1.25rem;">
+          <a href="https://www.thompsonkartraceway.com/_files/ugd/680089_8cde0f377bf14c0f82d10fd61e6a0ee2.pdf" target="_blank" class="btn-primary" style="display: inline-block; padding: 0.65rem 1.25rem; font-size: 0.9rem;">
+            By-Laws
+          </a>
+        </div>
+
+        <div style="margin-top: 1.25rem;">
+          <a href="https://5a6160e0-a74f-4ff6-8f42-d79a4931a856.filesusr.com/ugd/5e712b_830ef39508744281910ac5a1605f2172.pdf" target="_blank" class="btn-primary" style="display: inline-block; padding: 0.65rem 1.25rem; font-size: 0.9rem;">
+            Non-Profit Information
+          </a>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- Right Sidebar Column -->
+    <aside>
+
+      <!-- Navigation Sidebar Card -->
+      <section class="card">
+        <h2>Quick Links</h2>
+        <ul class="quick-links-list">
+          <li><a href="#about-ckra">About CKRA</a></li>
+          <li><a href="#board">Board of Directors</a></li>
+          <li><a href="#membership">Club Membership</a></li>
+          <li><a href="raceinfo.html#class-structure">Class Structure</a></li>
+          <li><a href="raceinfo.html#fees">Race Day Fees</a></li>
+          <li><a href="gettingstarted.html">Getting Started Guide</a></li>
+        </ul>
+      </section>
+
+      <!-- Join Mailing List -->
+      <section class="card">
+        <h2>Join the Mailing List!</h2>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+
+    </aside>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <h4>Kuhnle Motorsports Park Kart Raceway</h4>
+        <p>8233 Sidley Road - Thompson, Ohio 44086</p>
+        <p>Phone: 440-289-5291</p>
+      </div>
+    </div>
+    <div class="copyright">
+      &copy; 2026 Championship Kart Racing Association | RippleChar Limited
+    </div>
+  </footer>
+
+  <!-- JavaScript for Sponsor Ticker Sync -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const slides = document.querySelectorAll('.sponsor-slide');
+      let currentIndex = 0;
+      const intervalTime = 5000;
+
+      if (slides.length > 0) {
+        setInterval(() => {
+          slides[currentIndex].classList.remove('active');
+          currentIndex = (currentIndex + 1) % slides.length;
+          slides[currentIndex].classList.add('active');
+        }, intervalTime);
+      }
+    });
+  </script>
+</body>
+</html>

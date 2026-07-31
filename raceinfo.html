@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Race Information | KMP Kart Raceway</title>
+  
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Inline extensions matching site aesthetics */
+    .hero-subtitle {
+      font-size: 1.25rem;
+      color: var(--accent-yellow);
+      font-weight: 700;
+      margin-top: -0.5rem;
+      margin-bottom: 1.5rem;
+      font-style: italic;
+    }
+
+    .article-text p {
+      margin-bottom: 1.25rem;
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      line-height: 1.7;
+    }
+
+    .class-intro-box {
+      background: #f8f9fa;
+      border-left: 4px solid var(--primary-green, #28a745);
+      padding: 1.25rem;
+      margin-bottom: 2rem;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .class-intro-box p {
+      margin-bottom: 0.75rem;
+      font-size: 0.95rem;
+    }
+
+    .class-intro-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .class-card {
+      background: #ffffff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    }
+
+    .class-card h3 {
+      font-size: 1.25rem;
+      color: var(--primary-dark, #111);
+      border-bottom: 2px solid var(--accent-yellow, #ffcc00);
+      padding-bottom: 0.35rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .class-card h3 .age-tag {
+      font-size: 0.85rem;
+      font-weight: bold;
+      background: #e9ecef;
+      color: #333;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+    }
+
+    .class-card ul {
+      margin: 0.5rem 0 1rem 1.25rem;
+      padding: 0;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .class-card li {
+      margin-bottom: 0.35rem;
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .info-table th, 
+    .info-table td {
+      padding: 0.65rem 0.85rem;
+      text-align: left;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    .info-table th {
+      background-color: var(--primary-dark, #111);
+      color: #fff;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 0.5px;
+    }
+
+    .info-table tr:nth-child(even) {
+      background-color: #f8f9fa;
+    }
+
+    .spec-fuel-box {
+      background: #fff8e6;
+      border: 1px solid #ffe0b2;
+      border-radius: 6px;
+      padding: 1.25rem;
+      margin: 2rem 0;
+    }
+
+    .spec-fuel-box h3 {
+      margin-top: 0;
+      color: #b78103;
+      font-size: 1.15rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: bold;
+      background: var(--accent-yellow, #ffcc00);
+      color: var(--text-dark, #111);
+    }
+
+    .quick-links-list {
+      list-style-type: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .quick-links-list a {
+      display: block;
+      padding: 0.75rem 1rem;
+      background: #f1f3f5;
+      border-left: 3px solid var(--primary-green, #28a745);
+      border-radius: 0 4px 4px 0;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--primary-dark, #111);
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .quick-links-list a:hover {
+      background: #e9ecef;
+      padding-left: 1.25rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="index.html">
+        <img src="./content/kmpklogo.avif" alt="KMPK Logo" class="logo">
+      </a>
+    </div>
+
+    <!-- Centered Navigation Links -->
+    <nav class="topbar-nav">
+        <a href="gettingstarted.html">Getting Started</a>
+        <a href="raceinfo.html">Race Info</a>
+        <a href="ckra.html">CKRA</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="index.html#more">More</a>
+    </nav>
+
+    <!-- Right Sponsor Ticker / Image Deck -->
+    <div class="topbar-right">
+      <div class="sponsor-ticker" id="sponsorTicker">
+        <div class="sponsor-slide active">
+          <img src="./content/x37products.avif" alt="X37 Pit Products" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/acrossthepond.avif" alt="ATP Logo" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/cpt.avif" alt="Chardon Performance" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/chardonwelding.avif" alt="Chardon Welding" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/klotz.avif" alt="Klotz" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/rocketech.avif" alt="Rocketech" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/redigo.avif" alt="Redigo Banner" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/cometic.avif" alt="Cometic Banner" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Race Day Information & Rules</h1>
+      <div class="hero-subtitle">Everything you need to compete at Kuhnle Motorsports Park Kart Raceway</div>
+      <p>Find class structures, spec details, daily fees, weather policies, and championship standings below.</p>
+    </div>
+  </section>
+
+  <!-- Main Content Layout -->
+  <div class="main-layout">
+    
+    <!-- Left Main Content Column -->
+    <main>
+
+      <!-- Class Structure Section -->
+      <article class="card article-text" id="class-structure">
+        <h2>Class Structures</h2>
+        
+        <div class="class-intro-box">
+          <p><strong>Thompson Kart Raceway is a member track of the NKA.</strong> Racing operations are regulated by the NKA Tech Manual unless otherwise noted.</p>
+          <p>In the interests of our Club's membership, CKRA class structures deviate from the associated class structures listed in the NKA Tech Manual. If any particular exception or deviation is not specifically indicated below, then follow NKA regulations.</p>
+          <p>It is the responsibility of the driver/crew chief to know and understand the rules. NKA updates their regulations as necessary throughout the year and can be viewed on the NKA website. CKRA also reserves the right to update regulations as necessary and will post updates on the CKRA website.</p>
+        </div>
+
+        <!-- Kid Karts -->
+        <div class="class-card">
+          <h3>KID KARTS <span class="age-tag">Ages 5 to 7</span></h3>
+          <p>Participation class per NKA rules to allow children to learn to race in a friendly, fun environment. No season points. Participation awards to each Kid Kart driver.</p>
+          <ul>
+            <li><strong>Gearing:</strong> Chain
+              <ul>
+                <li><strong>Comer:</strong> #219 chain, 10-tooth front sprocket, 89-tooth rear sprocket</li>
+                <li><strong>LO206:</strong> #35 chain, 17-tooth front sprocket, 57-tooth rear sprocket</li>
+              </ul>
+            </li>
+            <li><strong>Tires:</strong> Size 10 x 4.50 or 4.60 x 5 (Maximum rear tire circumference: 33.75")</li>
+            <li><strong>Weight:</strong>
+              <ul>
+                <li><strong>Option One:</strong> Minimum 150 lbs. (Kart with Comer 50/51cc)</li>
+                <li><strong>Option Two:</strong> Minimum 170 lbs. (Kart with Briggs LO206)</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Cadet 2-Cycle -->
+        <div class="class-card">
+          <h3>CADET 2-CYCLE <span class="age-tag">Ages 8 to 12</span></h3>
+          <table class="info-table">
+            <thead>
+              <tr>
+                <th>Engine</th>
+                <th>Minimum Weight</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>IAME Micro Swift</td>
+                <td>250 lbs.</td>
+              </tr>
+              <tr>
+                <td>Micro ROK</td>
+                <td>255 lbs.</td>
+              </tr>
+              <tr>
+                <td>Yamaha <em>(Welcome to run, parity not guaranteed)</em></td>
+                <td>235 lbs.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p><strong>Spec Tire:</strong> MG RED SH or SH2</p>
+          <p><small>* CKRA reserves the right to make adjustments to class specs in the interest of maintaining parity.</small></p>
+        </div>
+
+        <!-- Cadet Briggs 206 -->
+        <div class="class-card">
+          <h3>CADET BRIGGS 206 <span class="age-tag">Ages 8 to 12</span></h3>
+          <ul>
+            <li><strong>Engine:</strong> Briggs Racing 206</li>
+            <li><strong>Exhaust:</strong> RLV pipe (#5506, #5507)</li>
+            <li><strong>Weight & Carburetor Specs:</strong>
+              <ul>
+                <li><strong>Option One:</strong> Minimum 255 lbs. – Must use Red slide (#555733) in Carburetor with carb lock</li>
+                <li><strong>Option Two:</strong> Minimum 295 lbs. – Must use Green slide (#555740) in Carburetor with carb lock. <em>(Maximum kart-only weight without driver for Green slide is 205 lbs.)</em></li>
+              </ul>
+            </li>
+            <li><strong>Spec Tire Options:</strong> MOJO D2, MG RED SH or SH2, Hoosier R60B, or Vega VAH Red</li>
+            <li><strong>Bodywork:</strong> NKA bodywork rules apply</li>
+          </ul>
+        </div>
+
+        <!-- Junior 2-Cycle -->
+        <div class="class-card">
+          <h3>JUNIOR 2-CYCLE <span class="age-tag">Ages 11 to 15</span></h3>
+          <ul>
+            <li><strong>Engine:</strong> IAME KA100</li>
+            <li><strong>Weight:</strong> 320 lbs.</li>
+            <li><strong>Exhaust:</strong> 22mm IAME Exhaust Restrictor</li>
+            <li><strong>Spec Tire:</strong> MG RED SH or SH2</li>
+          </ul>
+        </div>
+
+        <!-- Junior Briggs 206 -->
+        <div class="class-card">
+          <h3>JUNIOR BRIGGS 206 <span class="age-tag">Ages 11 to 15</span></h3>
+          <ul>
+            <li><strong>Engine:</strong> Briggs Racing 206</li>
+            <li><strong>Exhaust:</strong> RLV pipe (#5506, #5507)</li>
+            <li><strong>Weight & Carburetor Specs:</strong>
+              <ul>
+                <li><strong>Option One:</strong> Minimum 300 lbs. – Must use Blue slide (#555734) in Carburetor with carb lock</li>
+                <li><strong>Option Two:</strong> Minimum 320 lbs. – Must use Yellow slide (#555741) in Carburetor with carb lock</li>
+              </ul>
+            </li>
+            <li><strong>Spec Tire Options:</strong> MOJO D2, MG RED SH or SH2, Hoosier R60B, or Vega VAH Red</li>
+            <li><strong>Bodywork:</strong> NKA bodywork rules apply</li>
+          </ul>
+        </div>
+
+        <!-- Senior 2-Cycle -->
+        <div class="class-card">
+          <h3>SENIOR 2-CYCLE <span class="age-tag">Ages 15 & Up</span></h3>
+          <table class="info-table">
+            <thead>
+              <tr>
+                <th>Engine Option</th>
+                <th>Minimum Weight</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Option One:</strong> IAME KA100</td>
+                <td>370 lbs.</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td><strong>Option Two:</strong> Yamaha KT100S</td>
+                <td>345 lbs.</td>
+                <td>SR-Y Pipe Exhaust, Clutch is mandatory</td>
+              </tr>
+            </tbody>
+          </table>
+          <p><strong>Spec Tire:</strong> MG RED SH or SH2</p>
+          <p><strong>Bodywork:</strong> NKA bodywork rules - CIK</p>
+        </div>
+
+        <!-- Senior Briggs 206 -->
+        <div class="class-card">
+          <h3>SENIOR BRIGGS 206 <span class="age-tag">Ages 15 & Up</span></h3>
+          <ul>
+            <li><strong>Engine:</strong> Briggs Racing 206</li>
+            <li><strong>Exhaust:</strong> RLV pipe (#5506, #5507)</li>
+            <li><strong>Weight:</strong> Minimum 360 lbs. (Option One – Must use Green coil)</li>
+            <li><strong>Spec Tire Options:</strong> MOJO D2, MG RED SH or SH2, Hoosier R60B, or Vega VAH Red</li>
+            <li><strong>Bodywork:</strong> NKA bodywork rules - Gold Cup or CIK</li>
+          </ul>
+        </div>
+
+        <!-- Masters Briggs 206 -->
+        <div class="class-card">
+          <h3>MASTERS BRIGGS 206 <span class="age-tag">Ages 35+</span></h3>
+          <ul>
+            <li><strong>Engine:</strong> Briggs Racing 206</li>
+            <li><strong>Exhaust:</strong> RLV pipe (#5506, #5507)</li>
+            <li><strong>Weight:</strong> 385 lbs.</li>
+            <li><strong>Spec Tire Options:</strong> MOJO D2, MG RED SH or SH2, Hoosier R60B, or Vega VAH Red</li>
+            <li><strong>Bodywork:</strong> NKA bodywork rules - Gold Cup or CIK</li>
+            <li><strong>Age Waiver:</strong> Drivers 18 years and older who are over 200 lbs. can request an age waiver. Age waivers can be revoked for rough driving.</li>
+          </ul>
+        </div>
+
+        <!-- Spec Fuel Section -->
+        <div class="spec-fuel-box" id="spec-fuel">
+          <h3>SPEC FUEL REGULATIONS</h3>
+          <p><strong>2-Cycle Classes:</strong> 100% Gasoline/Oil Mix with 0% alcohol content.</p>
+          <p><strong>All Briggs 206 Classes:</strong> Sunoco 93 purchased at:<br>
+            <em>Hambden Redi Go – 13940 GAR Highway, Chardon, OH</em> (approx. 9 miles west of the track).
+          </p>
+        </div>
+
+        <!-- Novice Group -->
+        <div class="class-card" id="novice-group">
+          <h3>NOVICE GROUP(S)</h3>
+          <p>This group will be run on an as-needed basis to provide a place for new participants to learn to race without the hazard of running with seasoned veterans.</p>
+          <ul>
+            <li>The group can be comprised of 2-Cycle and 206 drivers of the same age group.</li>
+            <li>Finishing position will be as if they finished at the tail end of the appropriate class.</li>
+            <li><em>Example:</em> If there were 6 entries in the Cadet 2-cycle class, the highest finishing Cadet 2-cycle in the Novice Group would receive 7th place points for the day, and so on with any other Cadet 2-cycle. The same practice applies to Cadet Briggs 206 in that Novice Group.</li>
+            <li>This concept can be applied to any class if the number of entries warrant its use.</li>
+          </ul>
+        </div>
+
+      </article>
+
+      <!-- Race Day Fees & Memberships Section -->
+        <article class="card article-text" id="fees">
+            <h2>Race Day Fees & Memberships</h2>
+            <p>Below is the pricing breakdown for race entries, practice days, gate fees, and club memberships. All guests entering the facility must purchase a separate Pit Pass at the gate.</p>
+
+            <!-- Standard CKRA Points Race -->
+            <div class="class-card">
+            <h3>STANDARD CKRA POINTS RACE</h3>
+            <table class="info-table">
+                <thead>
+                <tr>
+                    <th>Fee Type</th>
+                    <th>Member Price</th>
+                    <th>Non-Member Price</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td><strong>Gate Fee / Pit Pass</strong></td>
+                    <td>$12.00</td>
+                    <td>$12.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Senior (65+) Gate Fee</strong></td>
+                    <td>$8.00</td>
+                    <td>$8.00</td>
+                </tr>
+                <tr>
+                    <td><strong>6 &amp; Under Gate Fee</strong></td>
+                    <td>Free</td>
+                    <td>Free</td>
+                </tr>
+                <tr>
+                    <td><strong>Driver Class Entry Fee</strong></td>
+                    <td>$50.00</td>
+                    <td>$55.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Each Additional Class Entry</strong></td>
+                    <td>$25.00</td>
+                    <td>$25.00</td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+
+            <!-- Kuhnle Cup -->
+            <div class="class-card">
+            <h3>KUHNLE CUP</h3>
+            <table class="info-table">
+                <thead>
+                <tr>
+                    <th>Fee Type</th>
+                    <th>Member Price</th>
+                    <th>Non-Member Price</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td><strong>Gate Fee / Pit Pass</strong></td>
+                    <td>$15.00</td>
+                    <td>$15.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Senior (65+) Gate Fee</strong></td>
+                    <td>$10.00</td>
+                    <td>$10.00</td>
+                </tr>
+                <tr>
+                    <td><strong>6 &amp; Under Gate Fee</strong></td>
+                    <td>Free</td>
+                    <td>Free</td>
+                </tr>
+                <tr>
+                    <td><strong>Driver Class Entry Fee</strong></td>
+                    <td>$65.00</td>
+                    <td>$70.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Each Additional Class Entry</strong></td>
+                    <td>$35.00</td>
+                    <td>$35.00</td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+
+            <!-- Hot Summer Nights -->
+            <div class="class-card">
+            <h3>HOT SUMMER NIGHTS</h3>
+            <table class="info-table">
+                <thead>
+                <tr>
+                    <th>Fee Type</th>
+                    <th>Member Price</th>
+                    <th>Non-Member Price</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td><strong>Gate Fee / Pit Pass</strong></td>
+                    <td>$12.00</td>
+                    <td>$12.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Senior (65+) Gate Fee</strong></td>
+                    <td>$8.00</td>
+                    <td>$8.00</td>
+                </tr>
+                <tr>
+                    <td><strong>6 &amp; Under Gate Fee</strong></td>
+                    <td>Free</td>
+                    <td>Free</td>
+                </tr>
+                <tr>
+                    <td><strong>Driver Class Entry Fee</strong></td>
+                    <td>$55.00</td>
+                    <td>$60.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Each Additional Class Entry</strong></td>
+                    <td>$30.00</td>
+                    <td>$30.00</td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+
+            <!-- Pit Pass Notice -->
+            <div class="class-intro-box" style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
+            <p><strong>Note:</strong> Race Fees and Practice Fees <strong>DO NOT</strong> include a Pit Pass. All guests entering the facility must purchase a separate Pit Pass at the gate.</p>
+            </div>
+
+            <!-- Practice Day Fees -->
+            <div class="class-card">
+            <h3>PRACTICE DAYS</h3>
+            
+            <h4 style="margin-top: 1rem; margin-bottom: 0.5rem; color: var(--primary-dark);">Wednesday Practice</h4>
+            <table class="info-table">
+                <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Member Price</th>
+                    <th>Non-Member Price</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td><strong>Gate Fee / Pit Pass</strong></td>
+                    <td colspan="2">$8.00 (Senior 65+: $6.00 | 6 &amp; Under: Free)</td>
+                </tr>
+                <tr>
+                    <td><strong>Driver Practice Pass</strong></td>
+                    <td>$20.00 / driver</td>
+                    <td>$25.00 / driver</td>
+                </tr>
+                </tbody>
+            </table>
+
+            <h4 style="margin-top: 1.5rem; margin-bottom: 0.5rem; color: var(--primary-dark);">Saturday Practice</h4>
+            <table class="info-table">
+                <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Member Price</th>
+                    <th>Non-Member Price</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td><strong>Gate Fee / Pit Pass</strong></td>
+                    <td colspan="2">$10.00 (Senior 65+: $6.00 | 6 &amp; Under: Free)</td>
+                </tr>
+                <tr>
+                    <td><strong>Driver Practice Pass</strong></td>
+                    <td>$30.00 / driver</td>
+                    <td>$35.00 / driver</td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+
+            <!-- CKRA Club Memberships -->
+            <div class="class-card" id="membership">
+            <h3>CKRA CLUB MEMBERSHIPS</h3>
+            <p><strong>Annual Associate Membership</strong> (Individual or Household)</p>
+            <ul>
+                <li><strong>At the track:</strong> $50.00</li>
+                <li><strong>Paid by mail:</strong> $35.00</li>
+            </ul>
+            
+            <div style="background: #f8f9fa; padding: 1rem; border-radius: 4px; margin-top: 1rem; border-left: 3px solid var(--primary-dark);">
+                <p style="margin-bottom: 0.5rem;"><strong>Mail Membership form &amp; payment to:</strong></p>
+                <p style="margin-bottom: 0.25rem; font-family: monospace; font-size: 1rem;">
+                James Denholm<br>
+                7153 Farnham Dr<br>
+                Mentor, Ohio 44060
+                </p>
+                <p style="margin-top: 0.5rem; margin-bottom: 0;"><small><em>* Please make checks payable to <strong>CKRA</strong>.</em></small></p>
+            </div>
+
+            <div style="margin-top: 1.25rem;">
+                <a href="https://5a6160e0-a74f-4ff6-8f42-d79a4931a856.filesusr.com/ugd/5e712b_f8e0ad9e56e547b198bf50924378091c.pdf" target="_blank" class="btn-primary" style="display: inline-block; padding: 0.65rem 1.25rem; font-size: 0.9rem;">
+                    Download Membership Form (PDF)
+                </a>
+            </div>
+            </div>
+
+        </article>
+
+        <!-- Weather Policy Section -->
+        <article class="card article-text" id="weather-policy">
+            <h2>Rain Racing Policy</h2>
+            <p>Our goal at TKR is to run as many of the scheduled races as possible.  
+                That generally means racing rain or shine.  
+                However, racing in cold wet weather is difficult, especially for young racers.
+                <b>Therefore, at 9am on raceday, if the temperature at the track is less than 
+                50˚ AND it is raining, Thompson Kart Raceway will cancel the event.</b>
+            </p>
+        </article>
+
+      <!-- Season Standings Section -->
+      <article class="card article-text" id="standings">
+        <h2>2026 Season Standings</h2>
+        <p>Points are updated following each championship event. Check back here regularly to track your points race!</p>
+
+        <table class="info-table">
+          <thead>
+            <tr>
+              <th>Pos</th>
+              <th>Driver Name</th>
+              <th>Class</th>
+              <th>Points</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="badge">1</span></td>
+              <td>Driver Placeholder A</td>
+              <td>LO206 Senior</td>
+              <td>450</td>
+            </tr>
+            <tr>
+              <td><span class="badge">2</span></td>
+              <td>Driver Placeholder B</td>
+              <td>LO206 Senior</td>
+              <td>425</td>
+            </tr>
+            <tr>
+              <td><span class="badge">3</span></td>
+              <td>Driver Placeholder C</td>
+              <td>LO206 Senior</td>
+              <td>390</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Driver Placeholder D</td>
+              <td>LO206 Senior</td>
+              <td>360</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Driver Placeholder E</td>
+              <td>LO206 Senior</td>
+              <td>310</td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+
+    </main>
+
+    <!-- Right Sidebar Column -->
+    <aside>
+
+      <!-- Quick Navigation Sidebar Card -->
+      <section class="card">
+        <h2>Quick Links</h2>
+        <ul class="quick-links-list">
+          <li><a href="#class-structure">Class Structure</a></li>
+          <li><a href="#spec-fuel">Spec Fuel Rules</a></li>
+          <li><a href="#novice-group">Novice Group</a></li>
+          <li><a href="#fees">Race Day Fees</a></li>
+          <li><a href="#membership">Club Membership</a></li>
+          <li><a href="#weather-policy">Weather Policy</a></li>
+          <li><a href="#standings">Season Standings</a></li>
+          <li><a href="https://www.nkaonline.com/rules">NKA Rulebook</a></li>
+        </ul>
+      </section>
+
+      <!-- Weather Widget -->
+      <section class="card">
+        <h2>Track Weather</h2>
+        <div class="weather-widget-container">
+          <a class="weatherwidget-io" href="https://forecast7.com/en/41d69n81d05/thompson/?unit=us" data-label_1="KMP Kart Raceway" data-label_2="Track Weather" data-theme="original">KMP Kart Raceway Track Weather</a>
+          <script>
+            !function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+          </script>
+        </div>
+      </section>
+
+      <!-- Join Mailing List -->
+      <section class="card">
+        <h2>Join the Mailing List!</h2>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+
+    </aside>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <h4>Kuhnle Motorsports Park Kart Raceway</h4>
+        <p>8233 Sidley Road - Thompson, Ohio 44086</p>
+        <p>Phone: 440-289-5291</p>
+      </div>
+    </div>
+    <div class="copyright">
+      &copy; 2026 Championship Kart Racing Association | RippleChar Limited
+    </div>
+  </footer>
+
+  <!-- JavaScript for Sponsor Ticker Sync -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const slides = document.querySelectorAll('.sponsor-slide');
+      let currentIndex = 0;
+      const intervalTime = 5000;
+
+      if (slides.length > 0) {
+        setInterval(() => {
+          slides[currentIndex].classList.remove('active');
+          currentIndex = (currentIndex + 1) % slides.length;
+          slides[currentIndex].classList.add('active');
+        }, intervalTime);
+      }
+    });
+  </script>
+</body>
+</html>

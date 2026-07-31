@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KMP Kart Raceway</title>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="topbar">
+    <!-- Left placeholder balances layout so nav remains truly centered -->
+    <div class="topbar-left">
+        <img src="./content/kmpklogo.avif" alt="KMPK Logo" class="logo" href="index.html">
+    </div>
+
+    <!-- Centered Navigation Links -->
+    <nav class="topbar-nav">
+        <a href="gettingstarted.html">Getting Started</a>
+        <a href="raceinfo.html">Race Info</a>
+        <a href="ckra.html">CKRA</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="index.html#more">More</a>
+    </nav>
+
+    <!-- Right Sponsor Ticker / Image Deck -->
+    <div class="topbar-right">
+        <div class="sponsor-ticker" id="sponsorTicker">
+        <div class="sponsor-slide active">
+            <img src="./content/x37products.avif" alt="X37 Pit Products" />
+        </div>
+        <div class="sponsor-slide">
+            <img src="./content/acrossthepond.avif" alt="ATP Logo" />
+        </div>
+        <div class="sponsor-slide">
+            <img src="./content/cpt.avif" alt="Chardon Performance" />
+        </div>
+        <div class="sponsor-slide">
+            <img src="./content/chardonwelding.avif" alt="Chardon Welding" />
+        </div>
+        <div class="sponsor-slide">
+            <img src="./content/klotz.avif" alt="Klotz" />
+        </div>
+        <div class="sponsor-slide">
+            <img src="./content/rocketech.avif" alt="Rocketech" />
+        </div>
+        <div class="sponsor-slide">
+            <img src="./content/redigo.avif" alt="Redigo Banner" />
+        </div>
+        <div class="sponsor-slide">
+            <img src="./content/cometic.avif" alt="Cometic Banner" />
+        </div>
+        </div>
+    </div>
+    </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Northeast Ohio's Premier Karting Circuit</h1>
+      <p>Are you ready to get started in Karting? Then we are the place for you. Many people do not get involved in Karting because they "don't know what to do or where to start." That's where we come in. At Kuhnle Motorsports Kart Raceway, we make it our mission to help drivers, young and old, get started in Karting and be there for them as they continue to grow into the sport.</p>
+      
+      <div class="nka-notice">
+        Thompson Kart Raceway is sanctioned by the National Karting Alliance (NKA). 
+        <a href="#" target="_blank">Rulebook can be found here</a>.
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Layout -->
+  <div class="main-layout">
+    
+    <!-- Left Column -->
+    <main>
+      <!-- Monthly Calendar Card -->
+      <section class="card">
+        <h2>Monthly Calendar</h2>
+        <div class="calendar-header">August 2026</div>
+        <div class="calendar-grid">
+            <div class="calendar-day-head">Sun</div>
+            <div class="calendar-day-head">Mon</div>
+            <div class="calendar-day-head">Tue</div>
+            <div class="calendar-day-head">Wed</div>
+            <div class="calendar-day-head">Thu</div>
+            <div class="calendar-day-head">Fri</div>
+            <div class="calendar-day-head">Sat</div>
+
+            <!-- Empty offset cells for August 2026 starting on Saturday -->
+            <div class="calendar-cell empty"></div>
+            <div class="calendar-cell empty"></div>
+            <div class="calendar-cell empty"></div>
+            <div class="calendar-cell empty"></div>
+            <div class="calendar-cell empty"></div>
+            <div class="calendar-cell empty"></div>
+            <div class="calendar-cell">1</div>
+
+            <div class="calendar-cell">2</div>
+            <div class="calendar-cell">3</div>
+            <div class="calendar-cell">4</div>
+            <div class="calendar-cell has-event" data-event-id="aug-5">
+                5
+                <span class="event-badge">Practice</span>
+            </div>
+            <div class="calendar-cell">6</div>
+            <div class="calendar-cell">7</div>
+            <div class="calendar-cell has-event" data-event-id="aug-8">
+                8
+                <span class="event-badge">HSN3 - Race 7</span>
+            </div>
+
+            <div class="calendar-cell">9</div>
+            <div class="calendar-cell">10</div>
+            <div class="calendar-cell">11</div>
+            <div class="calendar-cell has-event" data-event-id="aug-12">
+                12
+                <span class="event-badge">Practice</span>
+            </div>
+            <div class="calendar-cell">13</div>
+            <div class="calendar-cell">14</div>
+            <div class="calendar-cell has-event" data-event-id="aug-15">
+                15
+                <span class="event-badge">Race 8</span>
+            </div>
+
+            <div class="calendar-cell">16</div>
+            <div class="calendar-cell">17</div>
+            <div class="calendar-cell">18</div>
+            <div class="calendar-cell">19</div>
+            <div class="calendar-cell">20</div>
+            <div class="calendar-cell">21</div>
+            <div class="calendar-cell">22</div>
+
+            <div class="calendar-cell">23</div>
+            <div class="calendar-cell">24</div>
+            <div class="calendar-cell">25</div>
+            <div class="calendar-cell">26</div>
+            <div class="calendar-cell">27</div>
+            <div class="calendar-cell">28</div>
+            <div class="calendar-cell has-event" data-event-id="aug-29">
+                29
+                <span class="event-badge">HSN4 - Race 9</span>
+            </div>
+
+            <div class="calendar-cell">30</div>
+            <div class="calendar-cell">31</div>
+        </div>
+      </section>
+
+        <!-- Video Feed Card -->
+        <section class="card">
+            <div class="video-placeholder">
+                <video 
+                src="./content/kmpkvideo.mp4" 
+                autoplay 
+                loop 
+                muted 
+                playsinline 
+                controls>
+                </video>
+            </div>
+        </section>
+
+        <!-- Photo Ticker Card -->
+        <section class="card">
+            <h2>Photo Gallery</h2>
+            <div class="photo-ticker">
+                <img src="./content/2wheel.avif" alt="2 wheeling it">
+                <img src="./content/mtcurb.avif" alt="Big curb jump">
+                <img src="./content/oops.avif" alt="Landscaping">
+                <img src="./content/train.avif" alt="Bumper to bumper racing">
+            </div>
+        </section>
+    </main>
+
+    <!-- Right Sidebar -->
+    <aside>
+      <!-- Race Monitor Widget -->
+      <section class="card">
+        <h2>Race Monitor</h2>
+        <div class="widget-placeholder">
+          Live Timing & Scoring Feed
+        </div>
+        <!-- <iframe src="//api.race-monitor.com/Timing?accountid=1064&amp;source=www-thompsonkartraceway-com.filesusr.com" height="510" width="750" style="border: 0" allowfullscreen="true"></iframe> -->
+      </section>
+
+      <!-- Weather / Maps Widget -->
+      <section class="card">
+        <div class="weather-widget-container">
+            <a class="weatherwidget-io" href="https://forecast7.com/en/41d69n81d05/thompson/?unit=us" data-label_1="KMP Kart Raceway" data-label_2="Track Weather" data-theme="original" >KMP Kart Raceway Track Weather</a>
+            <script>
+                !function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+            </script>
+      </section>
+
+      <!-- Join Mailing List -->
+      <section class="card">
+        <h2>Join the Mailing List!</h2>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </aside>
+
+  </div>
+
+    <!-- Event Details Modal Window -->
+    <div class="modal-overlay" id="event-modal">
+        <div class="modal-card">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <h3 id="modal-title">Race Day Details</h3>
+            <div class="modal-details">
+            <p><strong>Date:</strong> <span id="modal-date"></span></p>
+            <p><strong>Event:</strong> <span id="modal-event"></span></p>
+            <p><strong>Gates Open:</strong> <span id="modal-gates"></span></p>
+            <p><strong>Layout:</strong> <span id="modal-layout"></span></p>
+            <img id="modal-image" src="" alt="Track Layout" style="display: none;">
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+        <div class="footer-info">
+            <h4>Kuhnle Motorsports Park Kart Raceway</h4>
+            <p>8233 Sidley Road - Thompson, Ohio 44086</p>
+            <p>Phone: 440-289-5291</p>
+        </div>
+        </div>
+        <div class="copyright">
+        &copy; 2026 Championship Kart Racing Association | RippleChar Limited
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+            // 1. Define your events dataset
+            const eventsData = {
+            "aug-5": {
+                date: "August 5, 2026",
+                event: "Practice",
+                gates: "6:00 PM",
+                layout: "Kar-cic",
+                image: "./content/kmpkkarcic.avif"
+            },
+            "aug-8": {
+                date: "August 8, 2026",
+                event: "HSN3 - Race 7",
+                gates: "1:00 PM",
+                layout: "Kar-cic",
+                image: "./content/kmpkkarcic.avif"
+            },
+            "aug-12": {
+                date: "August 12, 2026",
+                event: "Practice",
+                gates: "6:00 PM",
+                layout: "DK-DT",
+                image: "./content/kmpkdxdt.avif"
+            },
+            "aug-15": {
+                date: "August 15, 2026",
+                event: "Race 8",
+                gates: "10:00 AM",
+                layout: "Bea-Lupe' Loop",
+                image: "./content/kmpkbealupe.avif"
+            },
+            "aug-29": {
+                date: "August 29, 2026",
+                event: "HSN4 - Race 9",
+                gates: "1:00 PM",
+                layout: "DX-DT",
+                image: "./content/kmpkdxdt.avif"
+            }
+            };
+
+            // 2. Select DOM elements
+            const modal = document.getElementById('event-modal');
+            const modalClose = document.getElementById('modal-close');
+            const modalDate = document.getElementById('modal-date');
+            const modalEvent = document.getElementById('modal-event');
+            const modalGates = document.getElementById('modal-gates');
+            const modalLayout = document.getElementById('modal-layout');
+            const modalImage = document.getElementById('modal-image');
+
+            // 3. Attach click handler to ALL cells with events
+            document.querySelectorAll('.calendar-cell.has-event').forEach(cell => {
+            cell.addEventListener('click', () => {
+                const eventId = cell.getAttribute('data-event-id');
+                const details = eventsData[eventId];
+
+                if (details) {
+                modalDate.textContent = details.date;
+                modalEvent.textContent = details.event;
+                modalGates.textContent = details.gates;
+                modalLayout.textContent = details.layout;
+
+                if (details.image) {
+                    modalImage.src = details.image;
+                    modalImage.style.display = 'block';
+                } else {
+                    modalImage.style.display = 'none';
+                }
+
+                modal.classList.add('active');
+                }
+            });
+            });
+
+            // 4. Modal Closing Listeners
+            modalClose.addEventListener('click', () => {
+            modal.classList.remove('active');
+            });
+
+            modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.remove('active');
+            }
+            });
+
+            document.addEventListener('DOMContentLoaded', () => {
+                const slides = document.querySelectorAll('.sponsor-slide');
+                let currentIndex = 0;
+                const intervalTime = 5000; // Cycles every 3 seconds
+
+                if (slides.length > 0) {
+                    setInterval(() => {
+                    slides[currentIndex].classList.remove('active');
+                    currentIndex = (currentIndex + 1) % slides.length;
+                    slides[currentIndex].classList.add('active');
+                    }, intervalTime);
+                }
+            });
+    </script>
+</body>
+</html>

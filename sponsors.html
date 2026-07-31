@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sponsors | KMP Kart Raceway</title>
+  
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Page-specific inline extensions matching site layout */
+    .hero-subtitle {
+      font-size: 1.25rem;
+      color: var(--accent-yellow);
+      font-weight: 700;
+      margin-top: -0.5rem;
+      margin-bottom: 1.5rem;
+      font-style: italic;
+    }
+
+    .article-text p {
+      margin-bottom: 1.25rem;
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      line-height: 1.7;
+    }
+
+    .sponsors-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .sponsor-card {
+      background: #ffffff;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .sponsor-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    }
+
+    .sponsor-card img {
+      max-width: 100%;
+      height: auto;
+      max-height: 120px;
+      object-fit: contain;
+    }
+
+    .sponsor-card h3 {
+      font-size: 1rem;
+      color: var(--primary-dark, #111);
+      margin-top: 1rem;
+      text-align: center;
+    }
+
+    .quick-links-list {
+      list-style-type: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .quick-links-list a {
+      display: block;
+      padding: 0.75rem 1rem;
+      background: #f1f3f5;
+      border-left: 3px solid var(--primary-green, #28a745);
+      border-radius: 0 4px 4px 0;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--primary-dark, #111);
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .quick-links-list a:hover {
+      background: #e9ecef;
+      padding-left: 1.25rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="index.html">
+        <img src="./content/kmpklogo.avif" alt="KMPK Logo" class="logo">
+      </a>
+    </div>
+
+    <!-- Centered Navigation Links -->
+    <nav class="topbar-nav">
+        <a href="gettingstarted.html">Getting Started</a>
+        <a href="raceinfo.html">Race Info</a>
+        <a href="ckra.html">CKRA</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="index.html#more">More</a>
+    </nav>
+
+    <!-- Right Sponsor Ticker / Image Deck -->
+    <div class="topbar-right">
+      <div class="sponsor-ticker" id="sponsorTicker">
+        <div class="sponsor-slide active">
+          <img src="./content/x37products.avif" alt="X37 Pit Products" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/acrossthepond.avif" alt="ATP Logo" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/cpt.avif" alt="Chardon Performance" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/chardonwelding.avif" alt="Chardon Welding" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/klotz.avif" alt="Klotz" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/rocketech.avif" alt="Rocketech" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/redigo.avif" alt="Redigo Banner" />
+        </div>
+        <div class="sponsor-slide">
+          <img src="./content/cometic.avif" alt="Cometic Banner" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Our Series & Track Sponsors</h1>
+      <div class="hero-subtitle">Supporting Grassroots Karting in Northeast Ohio</div>
+      <p>We are grateful to our partners who support KMP Kart Raceway and the Championship Kart Racing Association.</p>
+    </div>
+  </section>
+
+  <!-- Main Content Layout -->
+  <div class="main-layout">
+    
+    <!-- Left Main Content Column -->
+    <main>
+
+      <article class="card article-text">
+        <h2>Official Partners</h2>
+        <p>Please support the businesses that help make local motorsport competition possible at KMP Kart Raceway.</p>
+
+        <div class="sponsors-grid">
+          <div class="sponsor-card">
+            <img src="./content/x37products.avif" alt="X37 Pit Products">
+            <h3>X37 Pit Products</h3>
+          </div>
+
+          <div class="sponsor-card">
+            <img src="./content/acrossthepond.avif" alt="Across The Pond">
+            <h3>Across The Pond</h3>
+          </div>
+
+          <div class="sponsor-card">
+            <img src="./content/cpt.avif" alt="Chardon Performance Therapy">
+            <h3>Chardon Performance Therapy</h3>
+          </div>
+
+          <div class="sponsor-card">
+            <img src="./content/chardonwelding.avif" alt="Chardon Welding">
+            <h3>Chardon Welding</h3>
+          </div>
+
+          <div class="sponsor-card">
+            <img src="./content/klotz.avif" alt="Klotz Synthetic Lubricants">
+            <h3>Klotz Lubricants</h3>
+          </div>
+
+          <div class="sponsor-card">
+            <img src="./content/rocketech.avif" alt="Rocketech Motorsports">
+            <h3>Rocketech Motorsports</h3>
+          </div>
+
+          <div class="sponsor-card">
+            <img src="./content/redigo.avif" alt="Hambden Redi Go">
+            <h3>Hambden Redi Go</h3>
+          </div>
+
+          <div class="sponsor-card">
+            <img src="./content/cometic.avif" alt="Cometic Gasket">
+            <h3>Cometic Gasket</h3>
+          </div>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- Right Sidebar Column -->
+    <aside>
+        <!-- Join Mailing List -->
+        <section class="card">
+            <h2>Join the Mailing List!</h2>
+            <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email Address" required>
+            <button type="submit">Subscribe</button>
+            </form>
+        </section>
+    </aside>
+
+  </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+        <div class="footer-info">
+            <h4>Kuhnle Motorsports Park Kart Raceway</h4>
+            <p>8233 Sidley Road - Thompson, Ohio 44086</p>
+            <p>Phone: 440-289-5291</p>
+        </div>
+        </div>
+        <div class="copyright">
+        &copy; 2026 Championship Kart Racing Association | RippleChar Limited
+        </div>
+    </footer>
+
+    <!-- JavaScript for Sponsor Ticker Sync -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+        const slides = document.querySelectorAll('.sponsor-slide');
+        let currentIndex = 0;
+        const intervalTime = 5000;
+
+        if (slides.length > 0) {
+            setInterval(() => {
+            slides[currentIndex].classList.remove('active');
+            currentIndex = (currentIndex + 1) % slides.length;
+            slides[currentIndex].classList.add('active');
+            }, intervalTime);
+        }
+        });
+    </script>
+</body>
+</html>
