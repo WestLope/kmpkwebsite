@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More | KMP Kart Raceway</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="./content/promo/favicon.png">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="topbar">
+        <div class="topbar-left">
+            <a href="index.html">
+                <img src="./content/promo/kmpklogo.avif" alt="KMPK Logo" class="logo">
+            </a>
+        </div>
+
+        <nav class="topbar-nav">
+            <a href="gettingstarted.html" class="nav-btn">Getting Started</a>
+            <a href="raceinfo.html" class="nav-btn">Race Info</a>
+            <a href="ckra.html" class="nav-btn">CKRA</a>
+            <a href="sponsors.html" class="nav-btn">Sponsors</a>
+            <a href="more.html" class="nav-btn btn-primary">More</a>
+        </nav>
+
+        <div class="topbar-right">
+            <div class="sponsor-ticker" id="sponsorTicker">
+                <div class="sponsor-slide active"><img src="./content/sponsors/x37products.avif" alt="X37 Pit Products" /></div>
+                <div class="sponsor-slide"><img src="./content/sponsors/acrossthepond.avif" alt="ATP Logo" /></div>
+                <div class="sponsor-slide"><img src="./content/sponsors/cpt.avif" alt="Chardon Performance" /></div>
+                <div class="sponsor-slide"><img src="./content/sponsors/chardonwelding.avif" alt="Chardon Welding" /></div>
+                <div class="sponsor-slide"><img src="./content/sponsors/klotz.avif" alt="Klotz" /></div>
+                <div class="sponsor-slide"><img src="./content/sponsors/rocketech.avif" alt="Rocketech" /></div>
+                <div class="sponsor-slide"><img src="./content/sponsors/redigo.avif" alt="Redigo Banner" /></div>
+                <div class="sponsor-slide"><img src="./content/sponsors/cometic.avif" alt="Cometic Banner" /></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Unified Hero Banner -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>More Track Info</h1>
+            <p>Explore track action photos, celebrate drivers who 
+                started their racing journey at Kuhnle Motorsports 
+                Park, and find deals on karts for sale!</p>
+        </div>
+    </section>
+
+    <div class="container" style="max-width: 1200px; margin: 2rem auto; padding: 0 1rem;">
+        <main style="display: flex; flex-direction: column; gap: 1.5rem; width: 100%;">
+            <!-- Photo Gallery CSS Grid -->
+            <section class="card full-gallery-section">
+                <h2>Photo Gallery</h2>
+                
+                <div class="full-photo-grid" id="fullPhotoGrid">
+                    <img src="./content/slideshow/2wheel.avif" alt="2 Wheel Action">
+                    <img src="./content/slideshow/5cadet.avif" alt="#5 kart">
+                    <img src="./content/slideshow/12margay.avif" alt="#12 kart">
+                    <img src="./content/slideshow/16cadet.avif" alt="#16 kart">
+                    <img src="./content/slideshow/27iame.avif" alt="#27 kart">
+                    <img src="./content/slideshow/28arrow.avif" alt="#28 kart">
+                    <img src="./content/slideshow/47cadet.avif" alt="#47 kart">
+                    <img src="./content/slideshow/56margay.avif" alt="#56 kart">
+                    <img src="./content/slideshow/fa04.avif" alt="#04 kart">
+                    <img src="./content/slideshow/fullgrid.avif" alt="Full grid">
+                    <img src="./content/slideshow/kart9.avif" alt="#9 kart">
+                    <img src="./content/slideshow/mtcurb.avif" alt="Big curb jump">
+                    <img src="./content/slideshow/oops.avif" alt="Landscaping">
+                    <img src="./content/slideshow/pfctyler.avif" alt="Dirt kart">
+                    <img src="./content/slideshow/train.avif" alt="Bumper to bumper racing">
+                    <img src="./content/promo/kmpkdrone.jpg" alt="Drone shot of the track">
+                </div>
+            </section>
+            
+            <!-- Hall of Fame / Alumni Section -->
+            <section class="card hall-of-fame-section">
+                <h2>KMPK Hall of Fame</h2>
+                <p class="section-desc">
+                    Honoring drivers who began their racing journey on our circuit 
+                    and advanced to regional, national, and international competition.
+                </p>
+
+                <div class="hof-grid">
+                    <div class="hof-card">
+                        <div class="hof-img-wrap">
+                            <img src="./content/hof/davidkalbsprint.jpg" alt="David Kalb Jr." >
+                        </div>
+                        <div class="hof-info">
+                            <h3>David Kalb Jr.</h3>
+                            <span class="hof-tier">Karting, Sprint Cars</span>
+                            <p>
+                                David's racing careed started at KMPK at age 5. David went on to 
+                                find success at the national level in karting, winning the WKA 
+                                Gold Cup 4-Cycle Junion Sportsman National Championship in 2013, 
+                                and now races 410 sprint cars and makes occasional appearances 
+                                in the World of Outlaws events.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="hof-card">
+                        <div class="hof-img-wrap">
+                            <img src="./content/hof/dougf500.jpg" alt="Doug Marsh">
+                        </div>
+                        <div class="hof-info">
+                            <h3>Doug Marsh</h3>
+                            <span class="hof-tier">Karting, F500</span>
+                            <p>
+                                Doug is the backbone of KMPK, but is also a seasoned racer. 
+                                Beginning in karts, Doug progressed to Formula 500, building 
+                                his own car and eventually winning the 2005 SCCA F500 National 
+                                Championship. In later years, he also had a top 10 finish 
+                                in the 2017 CKRA Senior LO206 championship. 
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="hof-card">
+                        <div class="hof-img-wrap">
+                            <img src="./content/hof/henrycar.jpg" alt="Henry Wheeler Imola" onerror="this.src='./content/slideshow/2wheel.avif';">
+                            <img src="./content/hof/henrytalent.jpg" alt="Henry Wheeler Talent Pool" onerror="this.src='./content/slideshow/mtcurb.avif';">
+                        </div>
+                        <div class="hof-info">
+                            <h3>Henry Wheeler</h3>
+                            <span class="hof-tier">Karting, Porsche Cup</span>
+                            <p>
+                                Henry started karting locally and frequently raced at KMPK 
+                                growing up, winning multiple national championships and collecting
+                                many wins in the Pro National Stars series. Recently, Henry made 
+                                the jump into the Porsche Carrera Cup Benelux series where 
+                                he has collected a rookie win and is a part of the Porsche 
+                                Talent Pool program.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="hof-card">
+                        <div class="hof-img-wrap">
+                            <img src="./content/hof/jpshuracan.jpg" alt="Driver 1 Name" onerror="this.src='./content/slideshow/2wheel.avif';">
+                        </div>
+                        <div class="hof-info">
+                            <h3>John Paul Southern Jr.</h3>
+                            <span class="hof-tier">Karting, FR, ADAC, GTWC, IMSA</span>
+                            <p>
+                                John Paul's early career began at KMPK, from where he 
+                                progressed to Formula Regional, then Trans Am. John Paul then went over 
+                                seas in 2021, competing in GT4, DTM, and ADAC GT Masters. 
+                                Since then, he has competed worldwide in GT cars in endurance 
+                                and sprint series, and is currently racing for LIQUI MOLY Team 
+                                Engstler in a Lamborghini Huracan GT3 EVO2.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="hof-card">
+                        <div class="hof-img-wrap">
+                            <img src="./content/hof/michaelb.jpg" alt="Driver 1 Name" onerror="this.src='./content/slideshow/2wheel.avif';">
+                        </div>
+                        <div class="hof-info">
+                            <h3>Michael Burton</h3>
+                            <span class="hof-tier">Karting</span>
+                            <p>
+                                Michael is a KMPK alumni with a seasoned karting resume, having 
+                                competed in national events for over a decade with many national 
+                                wins and podiums.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Have Photos to Share?</h2>
+                <p style="margin-bottom: 1rem; font-size: 0.95rem; color: #555;">
+                    Are you a driver or a spectator with great racing shots from KMPK? Send them in to be featured on our site!
+                </p>
+                <div class="nka-notice" style="display: block; text-align: center;">
+                    Phone: 440-289-5291
+                </div>
+            </section>
+
+            <section class="card classifieds-section">
+                <h2>Classifieds</h2>
+                <p class="section-desc">
+                    Are you looking to buy or sell a kart or other major parts? 
+                    Check out our classified listings to see what's for offer, 
+                    or sell your own!
+                </p>
+
+                <!-- Classifieds Grid -->
+                <div class="classifieds-grid">
+                    
+                    <!-- Item 1 -->
+                    <div class="classified-item">
+                        <div class="classified-img-wrap">
+                            <img src="./content/slideshow/12margay.avif" alt="Margay Ignite Kart">
+                            <span class="classified-price">$3,500</span>
+                        </div>
+                        <div class="classified-info">
+                            <span class="classified-badge">Karts</span>
+                            <h3>2022 Margay Ignite K3</h3>
+                            <p>Ready to race chassis with LO206 setup. Includes extra set of wheels and gears.</p>
+                            <div class="classified-contact">Call/Text: 987-654-3210</div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="classified-item">
+                        <div class="classified-img-wrap">
+                            <img src="./content/slideshow/5cadet.avif" alt="Cadet Racing Kart">
+                            <span class="classified-price">$1,850</span>
+                        </div>
+                        <div class="classified-info">
+                            <span class="classified-badge">Cadet</span>
+                            <h3>TopKart Cadet Roller</h3>
+                            <p>Clean frame with regular track time. Perfect entry-level kart for junior drivers.</p>
+                            <div class="classified-contact">Email: racer5@example.com</div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="classified-item">
+                        <div class="classified-img-wrap">
+                            <img src="./content/slideshow/28arrow.avif" alt="Briggs LO206 Engine">
+                            <span class="classified-price">$850</span>
+                        </div>
+                        <div class="classified-info">
+                            <span class="classified-badge">Engines</span>
+                            <h3>Briggs LO206 Complete Engine</h3>
+                            <p>Fresh pull from last season, low hours, dyno tested, includes clutch and header.</p>
+                            <div class="classified-contact">Call/Text: 123-456-7890</div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="classified-item">
+                        <div class="classified-img-wrap">
+                            <img src="./content/slideshow/fa04.avif" alt="IAME KA100 Package">
+                            <span class="classified-price">$5,100</span>
+                        </div>
+                        <div class="classified-info">
+                            <span class="classified-badge">Packages</span>
+                            <h3>2023 OTK KA100 Race Package</h3>
+                            <p>Complete turn-key package, fresh top end, includes MyChron5 dash unit.</p>
+                            <div class="classified-contact">Call/Text: 111-234-5678</div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>  
+
+        </main>
+    </div>
+
+    <!-- Image Preview Modal Window -->
+    <div class="modal-overlay" id="gallery-modal">
+        <div class="modal-card gallery-modal-card">
+            <button class="modal-close" id="gallery-modal-close">&times;</button>
+            <img id="gallery-modal-image" src="" alt="Full size photo preview">
+            <p id="gallery-modal-caption" style="text-align: center; margin-top: 10px; font-weight: 600; color: var(--primary-dark);"></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h4>Kuhnle Motorsports Park Kart Raceway</h4>
+                <p>8233 Sidley Road - Thompson, Ohio 44086</p>
+                <p>Phone: 440-289-5291</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Championship Kart Racing Association | RippleChar Limited
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Sponsor Ticker Loop
+            const slides = document.querySelectorAll('.sponsor-slide');
+            let currentIndex = 0;
+            const intervalTime = 5000;
+
+            if (slides.length > 0) {
+                setInterval(() => {
+                    slides[currentIndex].classList.remove('active');
+                    currentIndex = (currentIndex + 1) % slides.length;
+                    slides[currentIndex].classList.add('active');
+                }, intervalTime);
+            }
+
+            // Lightbox Modal for Photo Gallery
+            const galleryModal = document.getElementById('gallery-modal');
+            const galleryModalImg = document.getElementById('gallery-modal-image');
+            const galleryModalCaption = document.getElementById('gallery-modal-caption');
+            const galleryModalClose = document.getElementById('gallery-modal-close');
+
+            document.querySelectorAll('.full-photo-grid img').forEach(img => {
+                img.addEventListener('click', () => {
+                    galleryModalImg.src = img.src;
+                    galleryModalCaption.textContent = img.alt;
+                    galleryModal.classList.add('active');
+                });
+            });
+
+            galleryModalClose.addEventListener('click', () => {
+                galleryModal.classList.remove('active');
+            });
+
+            galleryModal.addEventListener('click', (e) => {
+                if (e.target === galleryModal) {
+                    galleryModal.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

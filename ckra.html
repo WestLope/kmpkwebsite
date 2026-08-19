@@ -1,115 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CKRA | KMP Kart Raceway</title>
-  
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/x-icon" href="./content/favicon.png">
-  <style>
-    /* Page-specific inline extensions matching site layout */
-    .hero-subtitle {
-      font-size: 1.25rem;
-      color: var(--accent-yellow);
-      font-weight: 700;
-      margin-top: -0.5rem;
-      margin-bottom: 1.5rem;
-      font-style: italic;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CKRA | KMP Kart Raceway</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="./content/promo/favicon.png">
+    <style>
+      /* Page-specific inline extensions matching site layout */
+      .hero-subtitle {
+        font-size: 1.25rem;
+        color: var(--accent-yellow);
+        font-weight: 700;
+        margin-top: -0.5rem;
+        margin-bottom: 1.5rem;
+        font-style: italic;
+      }
 
-    .btn-primary {
-      display: inline-block;
-      background: var(--accent-yellow);
-      color: var(--text-dark);
-      padding: 0.85rem 1.75rem;
-      border-radius: 4px;
-      font-weight: 800;
-      text-transform: uppercase;
-      text-decoration: none;
-      letter-spacing: 0.5px;
-      transition: all 0.2s ease;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    }
+      .btn-primary {
+        display: inline-block;
+        background: var(--accent-yellow);
+        color: var(--text-dark);
+        padding: 0.85rem 1.75rem;
+        border-radius: 4px;
+        font-weight: 800;
+        text-transform: uppercase;
+        text-decoration: none;
+        letter-spacing: 0.5px;
+        transition: all 0.2s ease;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      }
 
-    .btn-primary:hover {
-      background: #e5b800;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 14px rgba(0,0,0,0.3);
-    }
+      .btn-primary:hover {
+        background: #e5b800;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+      }
 
-    .article-text p {
-      margin-bottom: 1.25rem;
-      font-size: 1.05rem;
-      color: var(--text-dark);
-      line-height: 1.7;
-    }
+      .article-text p {
+        margin-bottom: 1.25rem;
+        font-size: 1.05rem;
+        color: var(--text-dark);
+        line-height: 1.7;
+      }
 
-    .info-box {
-      background: #f8f9fa;
-      border-left: 4px solid var(--primary-green, #28a745);
-      padding: 1.25rem;
-      margin-top: 1.5rem;
-      margin-bottom: 1.5rem;
-      border-radius: 0 4px 4px 0;
-    }
+      .info-box {
+        background: #f8f9fa;
+        border-left: 4px solid var(--primary-green, #28a745);
+        padding: 1.25rem;
+        margin-top: 1.5rem;
+        margin-bottom: 1.5rem;
+        border-radius: 0 4px 4px 0;
+      }
 
-    .board-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 1rem;
-      margin-top: 1rem;
-    }
+      .board-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+        margin-top: 1rem;
+      }
 
-    .board-member-card {
-      background: #f8f9fa;
-      border: 1px solid #e0e0e0;
-      border-radius: 6px;
-      padding: 1rem;
-      text-align: center;
-    }
+      .board-member-card {
+        background: #f8f9fa;
+        border: 1px solid #e0e0e0;
+        border-radius: 6px;
+        padding: 1rem;
+        text-align: center;
+      }
 
-    .board-role {
-      font-size: 0.8rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      color: var(--primary-dark, #111);
-      letter-spacing: 0.5px;
-      margin-bottom: 0.25rem;
-    }
+      .board-role {
+        font-size: 0.8rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        color: var(--primary-dark, #111);
+        letter-spacing: 0.5px;
+        margin-bottom: 0.25rem;
+      }
 
-    .board-name {
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: #333;
-    }
+      .board-name {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #333;
+      }
 
-    .quick-links-list {
-      list-style-type: none;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-    }
+      .quick-links-list {
+        list-style-type: none;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
 
-    .quick-links-list a {
-      display: block;
-      padding: 0.75rem 1rem;
-      background: #f1f3f5;
-      border-left: 3px solid var(--primary-green, #28a745);
-      border-radius: 0 4px 4px 0;
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--primary-dark, #111);
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
+      .quick-links-list a {
+        display: block;
+        padding: 0.75rem 1rem;
+        background: #f1f3f5;
+        border-left: 3px solid var(--primary-green, #28a745);
+        border-radius: 0 4px 4px 0;
+        font-size: 0.95rem;
+        font-weight: 600;
+        color: var(--primary-dark, #111);
+        text-decoration: none;
+        transition: all 0.2s ease;
+      }
 
-    .quick-links-list a:hover {
-      background: #e9ecef;
-      padding-left: 1.25rem;
-    }
-  </style>
+      .quick-links-list a:hover {
+        background: #e9ecef;
+        padding-left: 1.25rem;
+      }
+    </style>
 </head>
 <body>
 
@@ -117,48 +117,48 @@
   <header class="topbar">
     <div class="topbar-left">
       <a href="index.html">
-        <img src="./content/kmpklogo.avif" alt="KMPK Logo" class="logo">
+        <img src="./content/promo/kmpklogo.avif" alt="KMPK Logo" class="logo">
       </a>
     </div>
 
     <!-- Centered Navigation Links -->
     <nav class="topbar-nav">
-        <a href="gettingstarted.html">Getting Started</a>
-        <a href="raceinfo.html">Race Info</a>
-        <a href="ckra.html">CKRA</a>
-        <a href="sponsors.html">Sponsors</a>
-        <a href="index.html#more">More</a>
+        <a class="nav-btn" href="gettingstarted.html">Getting Started</a>
+        <a class="nav-btn" href="raceinfo.html">Race Info</a>
+        <a class="nav-btn btn-primary" href="ckra.html">CKRA</a>
+        <a class="nav-btn" href="sponsors.html">Sponsors</a>
+        <a class="nav-btn" href="more.html">More</a>
     </nav>
 
-    <!-- Right Sponsor Ticker / Image Deck -->
-    <div class="topbar-right">
-      <div class="sponsor-ticker" id="sponsorTicker">
-        <div class="sponsor-slide active">
-          <img src="./content/x37products.avif" alt="X37 Pit Products" />
+        <!-- Right Sponsor Ticker / Image Deck -->
+        <div class="topbar-right">
+            <div class="sponsor-ticker" id="sponsorTicker">
+                <div class="sponsor-slide active">
+                    <img src="./content/sponsors/x37products.avif" alt="X37 Pit Products" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/acrossthepond.avif" alt="ATP Logo" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/cpt.avif" alt="Chardon Performance" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/chardonwelding.avif" alt="Chardon Welding" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/klotz.avif" alt="Klotz" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/rocketech.avif" alt="Rocketech" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/redigo.avif" alt="Redigo Banner" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/cometic.avif" alt="Cometic Banner" />
+                </div>
+            </div>
         </div>
-        <div class="sponsor-slide">
-          <img src="./content/acrossthepond.avif" alt="ATP Logo" />
-        </div>
-        <div class="sponsor-slide">
-          <img src="./content/cpt.avif" alt="Chardon Performance" />
-        </div>
-        <div class="sponsor-slide">
-          <img src="./content/chardonwelding.avif" alt="Chardon Welding" />
-        </div>
-        <div class="sponsor-slide">
-          <img src="./content/klotz.avif" alt="Klotz" />
-        </div>
-        <div class="sponsor-slide">
-          <img src="./content/rocketech.avif" alt="Rocketech" />
-        </div>
-        <div class="sponsor-slide">
-          <img src="./content/redigo.avif" alt="Redigo Banner" />
-        </div>
-        <div class="sponsor-slide">
-          <img src="./content/cometic.avif" alt="Cometic Banner" />
-        </div>
-      </div>
-    </div>
   </header>
 
   <!-- Hero Banner -->

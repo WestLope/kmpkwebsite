@@ -1,211 +1,207 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KMP Kart Raceway</title>
-  
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/x-icon" href="./content/favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KMP Kart Raceway</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="./content/promo/favicon.png">
 </head>
 <body>
   <!-- Navigation -->
-  <header class="topbar">
-    <!-- Left placeholder balances layout so nav remains truly centered -->
-    <div class="topbar-left">
-        <img src="./content/kmpklogo.avif" alt="KMPK Logo" class="logo" href="index.html">
-    </div>
+    <header class="topbar">
+        <!-- Left placeholder balances layout so nav remains truly centered -->
+        <div class="topbar-left">
+            <img src="./content/promo/kmpklogo.avif" alt="KMPK Logo" class="logo" href="index.html">
+        </div>
 
-    <!-- Centered Navigation Links -->
-    <nav class="topbar-nav">
-        <a href="gettingstarted.html">Getting Started</a>
-        <a href="raceinfo.html">Race Info</a>
-        <a href="ckra.html">CKRA</a>
-        <a href="sponsors.html">Sponsors</a>
-        <a href="index.html#more">More</a>
-    </nav>
+        <!-- Centered Navigation Links -->
+        <nav class="topbar-nav">
+            <a class="nav-btn" href="gettingstarted.html">Getting Started</a>
+            <a class="nav-btn" href="raceinfo.html">Race Info</a>
+            <a class="nav-btn" href="ckra.html">CKRA</a>
+            <a class="nav-btn" href="sponsors.html">Sponsors</a>
+            <a class="nav-btn" href="more.html">More</a>
+        </nav>
 
-    <!-- Right Sponsor Ticker / Image Deck -->
-    <div class="topbar-right">
-        <div class="sponsor-ticker" id="sponsorTicker">
-        <div class="sponsor-slide active">
-            <img src="./content/x37products.avif" alt="X37 Pit Products" />
+        <!-- Right Sponsor Ticker / Image Deck -->
+        <div class="topbar-right">
+            <div class="sponsor-ticker" id="sponsorTicker">
+                <div class="sponsor-slide active">
+                    <img src="./content/sponsors/x37products.avif" alt="X37 Pit Products" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/acrossthepond.avif" alt="ATP Logo" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/cpt.avif" alt="Chardon Performance" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/chardonwelding.avif" alt="Chardon Welding" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/klotz.avif" alt="Klotz" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/rocketech.avif" alt="Rocketech" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/redigo.avif" alt="Redigo Banner" />
+                </div>
+                <div class="sponsor-slide">
+                    <img src="./content/sponsors/cometic.avif" alt="Cometic Banner" />
+                </div>
+            </div>
         </div>
-        <div class="sponsor-slide">
-            <img src="./content/acrossthepond.avif" alt="ATP Logo" />
-        </div>
-        <div class="sponsor-slide">
-            <img src="./content/cpt.avif" alt="Chardon Performance" />
-        </div>
-        <div class="sponsor-slide">
-            <img src="./content/chardonwelding.avif" alt="Chardon Welding" />
-        </div>
-        <div class="sponsor-slide">
-            <img src="./content/klotz.avif" alt="Klotz" />
-        </div>
-        <div class="sponsor-slide">
-            <img src="./content/rocketech.avif" alt="Rocketech" />
-        </div>
-        <div class="sponsor-slide">
-            <img src="./content/redigo.avif" alt="Redigo Banner" />
-        </div>
-        <div class="sponsor-slide">
-            <img src="./content/cometic.avif" alt="Cometic Banner" />
-        </div>
-        </div>
-    </div>
     </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Northeast Ohio's Premier Karting Circuit</h1>
-      <p>Are you ready to get started in Karting? Then we are the place for you. Many people do not get involved in Karting because they "don't know what to do or where to start." That's where we come in. At Kuhnle Motorsports Kart Raceway, we make it our mission to help drivers, young and old, get started in Karting and be there for them as they continue to grow into the sport.</p>
-      
-      <div class="nka-notice">
-        Thompson Kart Raceway is sanctioned by the National Karting Alliance (NKA). 
-        <a href="#" target="_blank">Rulebook can be found here</a>.
-      </div>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Northeast Ohio's Premier Karting Circuit</h1>
+
+            <div class="hero-media-grid">
+                <!-- Photo Gallery Reel -->
+                <div class="hero-slideshow-container" id="heroSlideshow">
+                    <div class="hero-slide active">
+                        <img src="./content/slideshow/2wheel.avif" alt="2 wheeling it">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/5cadet.avif" alt="#5 kart">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/12margay.avif" alt="#12 kart">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/16cadet.avif" alt="#16 kart">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/27iame.avif" alt="#27 kart">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/28arrow.avif" alt="#28 kart">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/47cadet.avif" alt="#47 kart">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/56margay.avif" alt="#56 kart">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/fa04.avif" alt="#04 kart">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/fullgrid.avif" alt="Full grid">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/kart9.avif" alt="#9 kart">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/mtcurb.avif" alt="Big curb jump">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/oops.avif" alt="Landscaping">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/pfctyler.avif" alt="Dirt kart">
+                    </div>
+                    <div class="hero-slide">
+                        <img src="./content/slideshow/train.avif" alt="Bumper to bumper racing">
+                    </div>
+                </div>
+
+                <!-- Promotional Video Embed -->
+                <div class="video-placeholder" style="padding: 0;">
+                    <video 
+                        src="./content/promo/kmpkvideo.mp4" 
+                        autoplay 
+                        loop 
+                        muted 
+                        playsinline 
+                        controls>
+                    </video>
+                </div>
+            </div>
+
+            <p>Are you ready to get started in Karting? Then we are the place for you. Many people do not get involved in Karting because they "don't know what to do or where to start." That's where we come in. At Kuhnle Motorsports Kart Raceway, we make it our mission to help drivers, young and old, get started in Karting and be there for them as they continue to grow into the sport.</p>
+            
+            <div class="nka-notice">
+                Thompson Kart Raceway is sanctioned by the National Karting Alliance (NKA). 
+                <a href="#" target="_blank">Rulebook can be found here</a>.
+            </div>
+
+            <br></br>
+
+            <div class="nka-notice">
+                Get in touch via phone at 440-289-5291 or
+                <a href="#mailing-list">Join the Mailing List</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Layout -->
+    <div class="main-layout">
+        <!-- Left Column -->
+        <main>
+            <!-- Monthly Calendar Card -->
+            <section class="card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                    <h2>Monthly Calendar</h2>
+                    <!-- Month Navigation Controls -->
+                    <div style="display: flex; gap: 0.5rem; align-items: center;">
+                        <button id="prev-month-btn" class="nav-btn" style="padding: 0.3rem 0.8rem; cursor: pointer;">&larr;</button>
+                        <button id="next-month-btn" class="nav-btn" style="padding: 0.3rem 0.8rem; cursor: pointer;">&rarr;</button>
+                    </div>
+                </div>
+
+                <div class="calendar-header" id="calendar-header">August 2026</div>
+                <div class="calendar-grid" id="calendar-grid">
+                    <div class="calendar-day-head">Sun</div>
+                    <div class="calendar-day-head">Mon</div>
+                    <div class="calendar-day-head">Tue</div>
+                    <div class="calendar-day-head">Wed</div>
+                    <div class="calendar-day-head">Thu</div>
+                    <div class="calendar-day-head">Fri</div>
+                    <div class="calendar-day-head">Sat</div>
+
+                    <!-- Day cells generated dynamically via JS below -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside>
+            <!-- Race Monitor Widget -->
+            <section class="card">
+                <h2>Race Monitor</h2>
+                <div class="widget-placeholder">
+                Live Timing & Scoring Feed
+                </div>
+            </section>
+
+            <!-- Weather / Maps Widget -->
+            <section class="card">
+                <div class="weather-widget-container">
+                    <a class="weatherwidget-io" href="https://forecast7.com/en/41d69n81d05/thompson/?unit=us" data-label_1="KMP Kart Raceway" data-label_2="Track Weather" data-theme="original" >KMP Kart Raceway Track Weather</a>
+                    <script>
+                        !function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+                    </script>
+                </div>
+            </section>
+
+            <!-- Join Mailing List -->
+            <section class="card" id="mailing-list">
+                <h2>Join the Mailing List!</h2>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </section>
+        </aside>
+
     </div>
-  </section>
-
-  <!-- Main Content Layout -->
-  <div class="main-layout">
-    
-    <!-- Left Column -->
-    <main>
-      <!-- Monthly Calendar Card -->
-      <section class="card">
-        <h2>Monthly Calendar</h2>
-        <div class="calendar-header">August 2026</div>
-        <div class="calendar-grid">
-            <div class="calendar-day-head">Sun</div>
-            <div class="calendar-day-head">Mon</div>
-            <div class="calendar-day-head">Tue</div>
-            <div class="calendar-day-head">Wed</div>
-            <div class="calendar-day-head">Thu</div>
-            <div class="calendar-day-head">Fri</div>
-            <div class="calendar-day-head">Sat</div>
-
-            <!-- Empty offset cells for August 2026 starting on Saturday -->
-            <div class="calendar-cell empty"></div>
-            <div class="calendar-cell empty"></div>
-            <div class="calendar-cell empty"></div>
-            <div class="calendar-cell empty"></div>
-            <div class="calendar-cell empty"></div>
-            <div class="calendar-cell empty"></div>
-            <div class="calendar-cell">1</div>
-
-            <div class="calendar-cell">2</div>
-            <div class="calendar-cell">3</div>
-            <div class="calendar-cell">4</div>
-            <div class="calendar-cell has-event" data-event-id="aug-5">
-                5
-                <span class="event-badge">Practice</span>
-            </div>
-            <div class="calendar-cell">6</div>
-            <div class="calendar-cell">7</div>
-            <div class="calendar-cell has-event" data-event-id="aug-8">
-                8
-                <span class="event-badge">HSN3 - Race 7</span>
-            </div>
-
-            <div class="calendar-cell">9</div>
-            <div class="calendar-cell">10</div>
-            <div class="calendar-cell">11</div>
-            <div class="calendar-cell has-event" data-event-id="aug-12">
-                12
-                <span class="event-badge">Practice</span>
-            </div>
-            <div class="calendar-cell">13</div>
-            <div class="calendar-cell">14</div>
-            <div class="calendar-cell has-event" data-event-id="aug-15">
-                15
-                <span class="event-badge">Race 8</span>
-            </div>
-
-            <div class="calendar-cell">16</div>
-            <div class="calendar-cell">17</div>
-            <div class="calendar-cell">18</div>
-            <div class="calendar-cell">19</div>
-            <div class="calendar-cell">20</div>
-            <div class="calendar-cell">21</div>
-            <div class="calendar-cell">22</div>
-
-            <div class="calendar-cell">23</div>
-            <div class="calendar-cell">24</div>
-            <div class="calendar-cell">25</div>
-            <div class="calendar-cell">26</div>
-            <div class="calendar-cell">27</div>
-            <div class="calendar-cell">28</div>
-            <div class="calendar-cell has-event" data-event-id="aug-29">
-                29
-                <span class="event-badge">HSN4 - Race 9</span>
-            </div>
-
-            <div class="calendar-cell">30</div>
-            <div class="calendar-cell">31</div>
-        </div>
-      </section>
-
-        <!-- Video Feed Card -->
-        <section class="card">
-            <div class="video-placeholder">
-                <video 
-                src="./content/kmpkvideo.mp4" 
-                autoplay 
-                loop 
-                muted 
-                playsinline 
-                controls>
-                </video>
-            </div>
-        </section>
-
-        <!-- Photo Ticker Card -->
-        <section class="card">
-            <h2>Photo Gallery</h2>
-            <div class="photo-ticker">
-                <img src="./content/2wheel.avif" alt="2 wheeling it">
-                <img src="./content/mtcurb.avif" alt="Big curb jump">
-                <img src="./content/oops.avif" alt="Landscaping">
-                <img src="./content/train.avif" alt="Bumper to bumper racing">
-            </div>
-        </section>
-    </main>
-
-    <!-- Right Sidebar -->
-    <aside>
-      <!-- Race Monitor Widget -->
-      <section class="card">
-        <h2>Race Monitor</h2>
-        <div class="widget-placeholder">
-          Live Timing & Scoring Feed
-        </div>
-        <!-- <iframe src="//api.race-monitor.com/Timing?accountid=1064&amp;source=www-thompsonkartraceway-com.filesusr.com" height="510" width="750" style="border: 0" allowfullscreen="true"></iframe> -->
-      </section>
-
-      <!-- Weather / Maps Widget -->
-      <section class="card">
-        <div class="weather-widget-container">
-            <a class="weatherwidget-io" href="https://forecast7.com/en/41d69n81d05/thompson/?unit=us" data-label_1="KMP Kart Raceway" data-label_2="Track Weather" data-theme="original" >KMP Kart Raceway Track Weather</a>
-            <script>
-                !function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
-            </script>
-      </section>
-
-      <!-- Join Mailing List -->
-      <section class="card">
-        <h2>Join the Mailing List!</h2>
-        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
-          <input type="text" placeholder="Your Name" required>
-          <input type="email" placeholder="Your Email Address" required>
-          <button type="submit">Subscribe</button>
-        </form>
-      </section>
-    </aside>
-
-  </div>
 
     <!-- Event Details Modal Window -->
     <div class="modal-overlay" id="event-modal">
@@ -213,11 +209,11 @@
             <button class="modal-close" id="modal-close">&times;</button>
             <h3 id="modal-title">Race Day Details</h3>
             <div class="modal-details">
-            <p><strong>Date:</strong> <span id="modal-date"></span></p>
-            <p><strong>Event:</strong> <span id="modal-event"></span></p>
-            <p><strong>Gates Open:</strong> <span id="modal-gates"></span></p>
-            <p><strong>Layout:</strong> <span id="modal-layout"></span></p>
-            <img id="modal-image" src="" alt="Track Layout" style="display: none;">
+                <p><strong>Date:</strong> <span id="modal-date"></span></p>
+                <p><strong>Event:</strong> <span id="modal-event"></span></p>
+                <p><strong>Gates Open:</strong> <span id="modal-gates"></span></p>
+                <p><strong>Layout:</strong> <span id="modal-layout"></span></p>
+                <img id="modal-image" src="" alt="Track Layout" style="display: none;">
             </div>
         </div>
     </div>
@@ -232,108 +228,216 @@
         </div>
         </div>
         <div class="copyright">
-        &copy; 2026 Championship Kart Racing Association | RippleChar Limited
+            &copy; 2026 Championship Kart Racing Association | RippleChar Limited
         </div>
     </footer>
 
-    <!-- JavaScript for Interactions -->
+    <!-- Dynamic Schedule Script -->
     <script>
-            // 1. Define your events dataset
-            const eventsData = {
-            "aug-5": {
-                date: "August 5, 2026",
-                event: "Practice",
-                gates: "6:00 PM",
-                layout: "Kar-cic",
-                image: "./content/kmpkkarcic.avif"
-            },
-            "aug-8": {
-                date: "August 8, 2026",
-                event: "HSN3 - Race 7",
-                gates: "1:00 PM",
-                layout: "Kar-cic",
-                image: "./content/kmpkkarcic.avif"
-            },
-            "aug-12": {
-                date: "August 12, 2026",
-                event: "Practice",
-                gates: "6:00 PM",
-                layout: "DK-DT",
-                image: "./content/kmpkdxdt.avif"
-            },
-            "aug-15": {
-                date: "August 15, 2026",
-                event: "Race 8",
-                gates: "10:00 AM",
-                layout: "Bea-Lupe' Loop",
-                image: "./content/kmpkbealupe.avif"
-            },
-            "aug-29": {
-                date: "August 29, 2026",
-                event: "HSN4 - Race 9",
-                gates: "1:00 PM",
-                layout: "DX-DT",
-                image: "./content/kmpkdxdt.avif"
+    document.addEventListener('DOMContentLoaded', () => {
+        // CSV Export URL (Avoids Google Sheet pubhtml CORS and iframe blocking issues)
+        const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSRD5sSC-fIov2X_jBXyiUmyzjnXk8QmwYeCfU6FgeIBoG58aFFokzByOg34o04gOAESXtD0F7FM3e4/pub?output=csv';
+
+        let fetchedEvents = {};
+        let currentDate = new Date(2026, 7, 1); // Default August 2026
+
+        const calendarHeader = document.getElementById('calendar-header');
+        const calendarGrid = document.getElementById('calendar-grid');
+        const prevBtn = document.getElementById('prev-month-btn');
+        const nextBtn = document.getElementById('next-month-btn');
+
+        const modal = document.getElementById('event-modal');
+        const modalClose = document.getElementById('modal-close');
+        const modalDate = document.getElementById('modal-date');
+        const modalEvent = document.getElementById('modal-event');
+        const modalGates = document.getElementById('modal-gates');
+        const modalLayout = document.getElementById('modal-layout');
+        const modalImage = document.getElementById('modal-image');
+
+        const layoutImages = {
+            'karcic': './content/layouts/kmpkkarcic.avif',
+            'dx-dt': './content/layouts/kmpkdxdt.avif',
+            'bea-lupe\' loop': './content/layouts/kmpkbealupe.avif',
+            'aj marsh': './content/layouts/kmpkajmarsh.avif'
+        };
+
+        // Render calendar IMMEDIATELY so grid shows on page load
+        renderCalendar(currentDate.getFullYear(), currentDate.getMonth());
+
+        async function loadScheduleFromSheet() {
+            try {
+                console.log("Fetching Google Sheet CSV...");
+                const response = await fetch(CSV_URL);
+                if (!response.ok) throw new Error(`HTTP Error: ${response.status}`);
+                
+                const csvText = await response.text();
+                console.log("1. Raw CSV Data Length:", csvText.length);
+
+                parseCSVData(csvText);
+                console.log("2. Parsed Events Object:", fetchedEvents);
+                
+                // Re-render calendar once events are populated
+                renderCalendar(currentDate.getFullYear(), currentDate.getMonth());
+            } catch (err) {
+                console.error('Fetch failed:', err);
             }
-            };
+        }
 
-            // 2. Select DOM elements
-            const modal = document.getElementById('event-modal');
-            const modalClose = document.getElementById('modal-close');
-            const modalDate = document.getElementById('modal-date');
-            const modalEvent = document.getElementById('modal-event');
-            const modalGates = document.getElementById('modal-gates');
-            const modalLayout = document.getElementById('modal-layout');
-            const modalImage = document.getElementById('modal-image');
-
-            // 3. Attach click handler to ALL cells with events
-            document.querySelectorAll('.calendar-cell.has-event').forEach(cell => {
-            cell.addEventListener('click', () => {
-                const eventId = cell.getAttribute('data-event-id');
-                const details = eventsData[eventId];
-
-                if (details) {
-                modalDate.textContent = details.date;
-                modalEvent.textContent = details.event;
-                modalGates.textContent = details.gates;
-                modalLayout.textContent = details.layout;
-
-                if (details.image) {
-                    modalImage.src = details.image;
-                    modalImage.style.display = 'block';
-                } else {
-                    modalImage.style.display = 'none';
-                }
-
-                modal.classList.add('active');
-                }
-            });
-            });
-
-            // 4. Modal Closing Listeners
-            modalClose.addEventListener('click', () => {
-            modal.classList.remove('active');
-            });
-
-            modal.addEventListener('click', (e) => {
-            if (e.target === modal) {
-                modal.classList.remove('active');
+        function initSlideshows() {
+            // 1. Hero Gallery Slideshow
+            const heroSlides = document.querySelectorAll('#heroSlideshow .hero-slide');
+            if (heroSlides.length > 0) {
+                let heroIdx = 0;
+                setInterval(() => {
+                    heroSlides[heroIdx].classList.remove('active');
+                    heroIdx = (heroIdx + 1) % heroSlides.length;
+                    heroSlides[heroIdx].classList.add('active');
+                }, 2000);
             }
-            });
 
-            document.addEventListener('DOMContentLoaded', () => {
-                const slides = document.querySelectorAll('.sponsor-slide');
-                let currentIndex = 0;
-                const intervalTime = 5000; // Cycles every 3 seconds
+            // 2. Topbar Sponsor Ticker
+            const sponsorSlides = document.querySelectorAll('#sponsorTicker .sponsor-slide');
+            if (sponsorSlides.length > 0) {
+                let sponsorIdx = 0;
+                setInterval(() => {
+                    sponsorSlides[sponsorIdx].classList.remove('active');
+                    sponsorIdx = (sponsorIdx + 1) % sponsorSlides.length;
+                    sponsorSlides[sponsorIdx].classList.add('active');
+                }, 3000); 
+            }
+        }
 
-                if (slides.length > 0) {
-                    setInterval(() => {
-                    slides[currentIndex].classList.remove('active');
-                    currentIndex = (currentIndex + 1) % slides.length;
-                    slides[currentIndex].classList.add('active');
-                    }, intervalTime);
+        function parseCSVData(csv) {
+            const monthNames = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+            let currentMonthIdx = 2; // Starts at March based on sheet start
+            let currentYear = 2026;
+
+            // Split CSV by lines
+            const lines = csv.split(/\r?\n/);
+
+            lines.forEach(line => {
+                // Split line by commas (handling quotes)
+                const rawCols = line.split(/,(?=(?:(?:[^"]*"){2})*[^"]*$)/).map(c => c.replace(/^"|"$/g, '').trim());
+                const filteredCols = rawCols.filter(c => c !== '');
+
+                if (filteredCols.length === 0) return;
+
+                // Check if line is a Month Header (e.g., "August")
+                const firstVal = filteredCols[0].toLowerCase();
+                if (monthNames.includes(firstVal)) {
+                    currentMonthIdx = monthNames.indexOf(firstVal);
+                    return; // Stop processing this header row
+                }
+
+                // Check if first column is a Day Number (1-31)
+                if (/^\d{1,2}$/.test(filteredCols[0])) {
+                    const dayNum = parseInt(filteredCols[0], 10);
+                    
+                    const mm = String(currentMonthIdx + 1).padStart(2, '0');
+                    const dd = String(dayNum).padStart(2, '0');
+                    const dateKey = `${currentYear}-${mm}-${dd}`;
+
+                    // CSV Column Structure: [Date, Day, Event, Time, Circuit]
+                    const eventName = filteredCols[2] || 'Track Event';
+                    const timeGates = filteredCols[3] || 'See Schedule';
+                    const layoutName = filteredCols[4] || 'Standard';
+
+                    const layoutKey = layoutName.toLowerCase();
+                    const matchedImage = layoutImages[layoutKey] || './content/layouts/kmpkkarcic.avif';
+
+                    fetchedEvents[dateKey] = {
+                        date: new Date(currentYear, currentMonthIdx, dayNum).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }),
+                        event: eventName,
+                        gates: timeGates,
+                        layout: layoutName,
+                        image: matchedImage
+                    };
                 }
             });
+        }
+
+        function renderCalendar(year, month) {
+            const monthName = new Date(year, month).toLocaleString('default', { month: 'long' });
+            calendarHeader.textContent = `${monthName} ${year}`;
+
+            calendarGrid.innerHTML = `
+                <div class="calendar-day-head">Sun</div>
+                <div class="calendar-day-head">Mon</div>
+                <div class="calendar-day-head">Tue</div>
+                <div class="calendar-day-head">Wed</div>
+                <div class="calendar-day-head">Thu</div>
+                <div class="calendar-day-head">Fri</div>
+                <div class="calendar-day-head">Sat</div>
+            `;
+
+            const firstDayIndex = new Date(year, month, 1).getDay();
+            const totalDays = new Date(year, month + 1, 0).getDate();
+
+            for (let i = 0; i < firstDayIndex; i++) {
+                const empty = document.createElement('div');
+                empty.className = 'calendar-cell empty';
+                calendarGrid.appendChild(empty);
+            }
+
+            for (let day = 1; day <= totalDays; day++) {
+                const cell = document.createElement('div');
+                cell.className = 'calendar-cell';
+                cell.appendChild(document.createTextNode(day));
+
+                const monthStr = String(month + 1).padStart(2, '0');
+                const dayStr = String(day).padStart(2, '0');
+                const dateKey = `${year}-${monthStr}-${dayStr}`;
+
+                const eventDetails = fetchedEvents[dateKey];
+
+                if (eventDetails) {
+                    cell.classList.add('has-event');
+                    
+                    const badge = document.createElement('span');
+                    badge.className = 'event-badge';
+                    badge.textContent = eventDetails.event;
+                    cell.appendChild(badge);
+
+                    cell.addEventListener('click', () => {
+                        modalDate.textContent = eventDetails.date;
+                        modalEvent.textContent = eventDetails.event;
+                        modalGates.textContent = eventDetails.gates;
+                        modalLayout.textContent = eventDetails.layout;
+
+                        if (eventDetails.image) {
+                            modalImage.src = eventDetails.image;
+                            modalImage.style.display = 'block';
+                        } else {
+                            modalImage.style.display = 'none';
+                        }
+
+                        modal.classList.add('active');
+                    });
+                }
+
+                calendarGrid.appendChild(cell);
+            }
+        }
+
+        prevBtn.addEventListener('click', () => {
+            currentDate.setMonth(currentDate.getMonth() - 1);
+            renderCalendar(currentDate.getFullYear(), currentDate.getMonth());
+        });
+
+        nextBtn.addEventListener('click', () => {
+            currentDate.setMonth(currentDate.getMonth() + 1);
+            renderCalendar(currentDate.getFullYear(), currentDate.getMonth());
+        });
+
+        modalClose.addEventListener('click', () => modal.classList.remove('active'));
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) modal.classList.remove('active');
+        });
+
+        // Start fetching
+        initSlideshows();
+        loadScheduleFromSheet();
+    });
     </script>
 </body>
 </html>
