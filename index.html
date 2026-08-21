@@ -235,6 +235,7 @@
     <!-- Dynamic Schedule Script -->
     <script>
     document.addEventListener('DOMContentLoaded', () => {
+        initSlideshows();
         // CSV Export URL (Avoids Google Sheet pubhtml CORS and iframe blocking issues)
         const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSRD5sSC-fIov2X_jBXyiUmyzjnXk8QmwYeCfU6FgeIBoG58aFFokzByOg34o04gOAESXtD0F7FM3e4/pub?output=csv';
 
@@ -435,7 +436,7 @@
         });
 
         // Start fetching
-        initSlideshows();
+        
         loadScheduleFromSheet();
     });
     </script>
