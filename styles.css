@@ -142,18 +142,6 @@ img, video {
   pointer-events: none;
 }
 
-/* Sidebar flexbox layout to enforce element ordering inside aside */
-aside {
-  display: flex;
-  flex-direction: column;
-}
-
-/* Force cards containing 'Quick Links' or 'Frequently Asked Questions' to top inside aside */
-aside .quick-links-card,
-aside .faq-card {
-  order: -1;
-}
-
 .sponsor-slide.active {
   opacity: 1;
   pointer-events: auto;
@@ -734,14 +722,12 @@ footer {
     font-size: 2.5rem;
   }
 
-  /* Two-column layout side-by-side */
   .main-layout {
     display: grid;
     grid-template-columns: 2fr 1fr;
     margin: 2rem auto;
     padding: 0 1.5rem;
     gap: 2rem;
-    align-items: start; /* Prevents sidebar from stretching unnaturally */
   }
 
   .calendar-cell {
